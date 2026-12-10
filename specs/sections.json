@@ -1,0 +1,10 @@
+[
+  { "key": "coach", "title": "Spyglass Coach" },
+  { "key": "azure", "title": "Azure Cloud" },
+  { "key": "reports", "title": "CISO Reports" },
+  { "key": "vuln", "title": "Vulnerability" },
+  { "key": "tactical", "title": "Tactical" },
+  { "key": "saw", "title": "SAW Workshop" },
+  { "key": "presentations", "title": "Presentations" },
+  { "key": "system", "title": "System" }
+]

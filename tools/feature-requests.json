@@ -1,0 +1,794 @@
+[
+  {
+    "uid": "sg-coach-trend-analysis",
+    "type": "feature",
+    "title": "Feature request: Grafana dashboard - Trend Analysis (/coach/trend-analysis)",
+    "body": "## Dashboard\nTrend Analysis\nApplication/planned route: /coach/trend-analysis\n\n## Implementation status\nA local evidence-only definition exists. This is not a claim of live deployment or complete application parity.\n\n## Acceptance criteria\n- Serve CISOs, managers and engineers with both headline findings and drillable evidence.\n- Declare the metric definition, denominator, current/historical scope, snapshot watermark and list caps.\n- Keep selected client, device group, time range and relevant filters across dashboard links; validate count/detail reconciliation for every tenant.\n- Refresh analysis with the underlying evidence, not static generated claims.\n- Present missing, stale, failed and unknown data explicitly; do not replace them with safe-looking zeros.\n- Verify application-specific KPI parity and live Grafana rendering before closing.\n- Measure every query against the two-second budget, including selected drill states.\n- Export approved evidence/narrative outputs with provenance where supported.\n\n## Dependencies\nApplication parity certification and drill contracts are required. Workshop tools require approved deck generation and authorized write workflows. Specialized models and missing feeds must stay visibly unavailable until their dependencies are met.\n\nNo customer data is included in this request.",
+    "url": "https://github.com/Quisitive/SpyglassCoachDashboard/issues/97",
+    "number": 97,
+    "status": "existing"
+  },
+  {
+    "uid": "sg-coach-secure-score-analysis",
+    "type": "feature",
+    "title": "Feature request: Grafana dashboard - Secure Score Analysis (/coach/secure-score-analysis)",
+    "body": "## Dashboard\nSecure Score Analysis\nApplication/planned route: /coach/secure-score-analysis\n\n## Implementation status\nA local evidence-only definition exists. This is not a claim of live deployment or complete application parity.\n\n## Acceptance criteria\n- Serve CISOs, managers and engineers with both headline findings and drillable evidence.\n- Declare the metric definition, denominator, current/historical scope, snapshot watermark and list caps.\n- Keep selected client, device group, time range and relevant filters across dashboard links; validate count/detail reconciliation for every tenant.\n- Refresh analysis with the underlying evidence, not static generated claims.\n- Present missing, stale, failed and unknown data explicitly; do not replace them with safe-looking zeros.\n- Verify application-specific KPI parity and live Grafana rendering before closing.\n- Measure every query against the two-second budget, including selected drill states.\n- Export approved evidence/narrative outputs with provenance where supported.\n\n## Dependencies\nApplication parity certification and drill contracts are required. Workshop tools require approved deck generation and authorized write workflows. Specialized models and missing feeds must stay visibly unavailable until their dependencies are met.\n\nNo customer data is included in this request.",
+    "url": "https://github.com/Quisitive/SpyglassCoachDashboard/issues/98",
+    "number": 98,
+    "status": "existing"
+  },
+  {
+    "uid": "sg-coach-regulatory-compliance",
+    "type": "feature",
+    "title": "Feature request: Grafana dashboard - Regulatory Compliance (/coach/regulatory-compliance)",
+    "body": "## Dashboard\nRegulatory Compliance\nApplication/planned route: /coach/regulatory-compliance\n\n## Implementation status\nA local evidence-only definition exists. This is not a claim of live deployment or complete application parity.\n\n## Acceptance criteria\n- Serve CISOs, managers and engineers with both headline findings and drillable evidence.\n- Declare the metric definition, denominator, current/historical scope, snapshot watermark and list caps.\n- Keep selected client, device group, time range and relevant filters across dashboard links; validate count/detail reconciliation for every tenant.\n- Refresh analysis with the underlying evidence, not static generated claims.\n- Present missing, stale, failed and unknown data explicitly; do not replace them with safe-looking zeros.\n- Verify application-specific KPI parity and live Grafana rendering before closing.\n- Measure every query against the two-second budget, including selected drill states.\n- Export approved evidence/narrative outputs with provenance where supported.\n\n## Dependencies\nApplication parity certification and drill contracts are required. Workshop tools require approved deck generation and authorized write workflows. Specialized models and missing feeds must stay visibly unavailable until their dependencies are met.\n\nNo customer data is included in this request.",
+    "url": "https://github.com/Quisitive/SpyglassCoachDashboard/issues/99",
+    "number": 99,
+    "status": "existing"
+  },
+  {
+    "uid": "sg-coach-defender-coverage",
+    "type": "feature",
+    "title": "Feature request: Grafana dashboard - Defender Coverage (/coach/defender-coverage)",
+    "body": "## Dashboard\nDefender Coverage\nApplication/planned route: /coach/defender-coverage\n\n## Implementation status\nA local evidence-only definition exists. This is not a claim of live deployment or complete application parity.\n\n## Acceptance criteria\n- Serve CISOs, managers and engineers with both headline findings and drillable evidence.\n- Declare the metric definition, denominator, current/historical scope, snapshot watermark and list caps.\n- Keep selected client, device group, time range and relevant filters across dashboard links; validate count/detail reconciliation for every tenant.\n- Refresh analysis with the underlying evidence, not static generated claims.\n- Present missing, stale, failed and unknown data explicitly; do not replace them with safe-looking zeros.\n- Verify application-specific KPI parity and live Grafana rendering before closing.\n- Measure every query against the two-second budget, including selected drill states.\n- Export approved evidence/narrative outputs with provenance where supported.\n\n## Dependencies\nApplication parity certification and drill contracts are required. Workshop tools require approved deck generation and authorized write workflows. Specialized models and missing feeds must stay visibly unavailable until their dependencies are met.\n\nNo customer data is included in this request.",
+    "url": "https://github.com/Quisitive/SpyglassCoachDashboard/issues/100",
+    "number": 100,
+    "status": "existing"
+  },
+  {
+    "uid": "sg-coach-security-alerts",
+    "type": "feature",
+    "title": "Feature request: Grafana dashboard - Security Alerts (/coach/security-alerts)",
+    "body": "## Dashboard\nSecurity Alerts\nApplication/planned route: /coach/security-alerts\n\n## Implementation status\nA local evidence-only definition exists. This is not a claim of live deployment or complete application parity.\n\n## Acceptance criteria\n- Serve CISOs, managers and engineers with both headline findings and drillable evidence.\n- Declare the metric definition, denominator, current/historical scope, snapshot watermark and list caps.\n- Keep selected client, device group, time range and relevant filters across dashboard links; validate count/detail reconciliation for every tenant.\n- Refresh analysis with the underlying evidence, not static generated claims.\n- Present missing, stale, failed and unknown data explicitly; do not replace them with safe-looking zeros.\n- Verify application-specific KPI parity and live Grafana rendering before closing.\n- Measure every query against the two-second budget, including selected drill states.\n- Export approved evidence/narrative outputs with provenance where supported.\n\n## Dependencies\nApplication parity certification and drill contracts are required. Workshop tools require approved deck generation and authorized write workflows. Specialized models and missing feeds must stay visibly unavailable until their dependencies are met.\n\nNo customer data is included in this request.",
+    "url": "https://github.com/Quisitive/SpyglassCoachDashboard/issues/101",
+    "number": 101,
+    "status": "existing"
+  },
+  {
+    "uid": "sg-coach-sentinel-health",
+    "type": "feature",
+    "title": "Feature request: Grafana dashboard - Sentinel Health (/coach/sentinel-health)",
+    "body": "## Dashboard\nSentinel Health\nApplication/planned route: /coach/sentinel-health\n\n## Implementation status\nA local evidence-only definition exists. This is not a claim of live deployment or complete application parity.\n\n## Acceptance criteria\n- Serve CISOs, managers and engineers with both headline findings and drillable evidence.\n- Declare the metric definition, denominator, current/historical scope, snapshot watermark and list caps.\n- Keep selected client, device group, time range and relevant filters across dashboard links; validate count/detail reconciliation for every tenant.\n- Refresh analysis with the underlying evidence, not static generated claims.\n- Present missing, stale, failed and unknown data explicitly; do not replace them with safe-looking zeros.\n- Verify application-specific KPI parity and live Grafana rendering before closing.\n- Measure every query against the two-second budget, including selected drill states.\n- Export approved evidence/narrative outputs with provenance where supported.\n\n## Dependencies\nApplication parity certification and drill contracts are required. Workshop tools require approved deck generation and authorized write workflows. Specialized models and missing feeds must stay visibly unavailable until their dependencies are met.\n\nNo customer data is included in this request.",
+    "url": "https://github.com/Quisitive/SpyglassCoachDashboard/issues/102",
+    "number": 102,
+    "status": "existing"
+  },
+  {
+    "uid": "sg-azure-subscriptions",
+    "type": "feature",
+    "title": "Feature request: Grafana dashboard - Subscriptions (/azure/subscriptions)",
+    "body": "## Dashboard\nSubscriptions\nApplication/planned route: /azure/subscriptions\n\n## Implementation status\nA local evidence-only definition exists. This is not a claim of live deployment or complete application parity.\n\n## Acceptance criteria\n- Serve CISOs, managers and engineers with both headline findings and drillable evidence.\n- Declare the metric definition, denominator, current/historical scope, snapshot watermark and list caps.\n- Keep selected client, device group, time range and relevant filters across dashboard links; validate count/detail reconciliation for every tenant.\n- Refresh analysis with the underlying evidence, not static generated claims.\n- Present missing, stale, failed and unknown data explicitly; do not replace them with safe-looking zeros.\n- Verify application-specific KPI parity and live Grafana rendering before closing.\n- Measure every query against the two-second budget, including selected drill states.\n- Export approved evidence/narrative outputs with provenance where supported.\n\n## Dependencies\nApplication parity certification and drill contracts are required. Workshop tools require approved deck generation and authorized write workflows. Specialized models and missing feeds must stay visibly unavailable until their dependencies are met.\n\nNo customer data is included in this request.",
+    "url": "https://github.com/Quisitive/SpyglassCoachDashboard/issues/103",
+    "number": 103,
+    "status": "existing"
+  },
+  {
+    "uid": "sg-azure-inventory",
+    "type": "feature",
+    "title": "Feature request: Grafana dashboard - Inventory (/azure/inventory)",
+    "body": "## Dashboard\nInventory\nApplication/planned route: /azure/inventory\n\n## Implementation status\nA local evidence-only definition exists. This is not a claim of live deployment or complete application parity.\n\n## Acceptance criteria\n- Serve CISOs, managers and engineers with both headline findings and drillable evidence.\n- Declare the metric definition, denominator, current/historical scope, snapshot watermark and list caps.\n- Keep selected client, device group, time range and relevant filters across dashboard links; validate count/detail reconciliation for every tenant.\n- Refresh analysis with the underlying evidence, not static generated claims.\n- Present missing, stale, failed and unknown data explicitly; do not replace them with safe-looking zeros.\n- Verify application-specific KPI parity and live Grafana rendering before closing.\n- Measure every query against the two-second budget, including selected drill states.\n- Export approved evidence/narrative outputs with provenance where supported.\n\n## Dependencies\nApplication parity certification and drill contracts are required. Workshop tools require approved deck generation and authorized write workflows. Specialized models and missing feeds must stay visibly unavailable until their dependencies are met.\n\nNo customer data is included in this request.",
+    "url": "https://github.com/Quisitive/SpyglassCoachDashboard/issues/104",
+    "number": 104,
+    "status": "existing"
+  },
+  {
+    "uid": "sg-azure-network-exposure",
+    "type": "feature",
+    "title": "Feature request: Grafana dashboard - Network Exposure (/azure/network-exposure)",
+    "body": "## Dashboard\nNetwork Exposure\nApplication/planned route: /azure/network-exposure\n\n## Implementation status\nA local evidence-only definition exists. This is not a claim of live deployment or complete application parity.\n\n## Acceptance criteria\n- Serve CISOs, managers and engineers with both headline findings and drillable evidence.\n- Declare the metric definition, denominator, current/historical scope, snapshot watermark and list caps.\n- Keep selected client, device group, time range and relevant filters across dashboard links; validate count/detail reconciliation for every tenant.\n- Refresh analysis with the underlying evidence, not static generated claims.\n- Present missing, stale, failed and unknown data explicitly; do not replace them with safe-looking zeros.\n- Verify application-specific KPI parity and live Grafana rendering before closing.\n- Measure every query against the two-second budget, including selected drill states.\n- Export approved evidence/narrative outputs with provenance where supported.\n\n## Dependencies\nApplication parity certification and drill contracts are required. Workshop tools require approved deck generation and authorized write workflows. Specialized models and missing feeds must stay visibly unavailable until their dependencies are met.\n\nNo customer data is included in this request.",
+    "url": "https://github.com/Quisitive/SpyglassCoachDashboard/issues/105",
+    "number": 105,
+    "status": "existing"
+  },
+  {
+    "uid": "sg-azure-public-paas",
+    "type": "feature",
+    "title": "Feature request: Grafana dashboard - Public Paas (/azure/public-paas)",
+    "body": "## Dashboard\nPublic Paas\nApplication/planned route: /azure/public-paas\n\n## Implementation status\nA local evidence-only definition exists. This is not a claim of live deployment or complete application parity.\n\n## Acceptance criteria\n- Serve CISOs, managers and engineers with both headline findings and drillable evidence.\n- Declare the metric definition, denominator, current/historical scope, snapshot watermark and list caps.\n- Keep selected client, device group, time range and relevant filters across dashboard links; validate count/detail reconciliation for every tenant.\n- Refresh analysis with the underlying evidence, not static generated claims.\n- Present missing, stale, failed and unknown data explicitly; do not replace them with safe-looking zeros.\n- Verify application-specific KPI parity and live Grafana rendering before closing.\n- Measure every query against the two-second budget, including selected drill states.\n- Export approved evidence/narrative outputs with provenance where supported.\n\n## Dependencies\nApplication parity certification and drill contracts are required. Workshop tools require approved deck generation and authorized write workflows. Specialized models and missing feeds must stay visibly unavailable until their dependencies are met.\n\nNo customer data is included in this request.",
+    "url": "https://github.com/Quisitive/SpyglassCoachDashboard/issues/106",
+    "number": 106,
+    "status": "existing"
+  },
+  {
+    "uid": "sg-reports-vulnerability-exposure",
+    "type": "feature",
+    "title": "Feature request: Grafana dashboard - Vulnerability Exposure (/reports/vulnerability-exposure)",
+    "body": "## Dashboard\nVulnerability Exposure\nApplication/planned route: /reports/vulnerability-exposure\n\n## Implementation status\nA local evidence-only definition exists. This is not a claim of live deployment or complete application parity.\n\n## Acceptance criteria\n- Serve CISOs, managers and engineers with both headline findings and drillable evidence.\n- Declare the metric definition, denominator, current/historical scope, snapshot watermark and list caps.\n- Keep selected client, device group, time range and relevant filters across dashboard links; validate count/detail reconciliation for every tenant.\n- Refresh analysis with the underlying evidence, not static generated claims.\n- Present missing, stale, failed and unknown data explicitly; do not replace them with safe-looking zeros.\n- Verify application-specific KPI parity and live Grafana rendering before closing.\n- Measure every query against the two-second budget, including selected drill states.\n- Export approved evidence/narrative outputs with provenance where supported.\n\n## Dependencies\nApplication parity certification and drill contracts are required. Workshop tools require approved deck generation and authorized write workflows. Specialized models and missing feeds must stay visibly unavailable until their dependencies are met.\n\nNo customer data is included in this request.",
+    "url": "https://github.com/Quisitive/SpyglassCoachDashboard/issues/107",
+    "number": 107,
+    "status": "existing"
+  },
+  {
+    "uid": "sg-reports-top-risks",
+    "type": "feature",
+    "title": "Feature request: Grafana dashboard - Top Risks (/reports/top-risks)",
+    "body": "## Dashboard\nTop Risks\nApplication/planned route: /reports/top-risks\n\n## Implementation status\nA local evidence-only definition exists. This is not a claim of live deployment or complete application parity.\n\n## Acceptance criteria\n- Serve CISOs, managers and engineers with both headline findings and drillable evidence.\n- Declare the metric definition, denominator, current/historical scope, snapshot watermark and list caps.\n- Keep selected client, device group, time range and relevant filters across dashboard links; validate count/detail reconciliation for every tenant.\n- Refresh analysis with the underlying evidence, not static generated claims.\n- Present missing, stale, failed and unknown data explicitly; do not replace them with safe-looking zeros.\n- Verify application-specific KPI parity and live Grafana rendering before closing.\n- Measure every query against the two-second budget, including selected drill states.\n- Export approved evidence/narrative outputs with provenance where supported.\n\n## Dependencies\nApplication parity certification and drill contracts are required. Workshop tools require approved deck generation and authorized write workflows. Specialized models and missing feeds must stay visibly unavailable until their dependencies are met.\n\nNo customer data is included in this request.",
+    "url": "https://github.com/Quisitive/SpyglassCoachDashboard/issues/108",
+    "number": 108,
+    "status": "existing"
+  },
+  {
+    "uid": "sg-reports-device-health",
+    "type": "feature",
+    "title": "Feature request: Grafana dashboard - Device Health (/reports/device-health)",
+    "body": "## Dashboard\nDevice Health\nApplication/planned route: /reports/device-health\n\n## Implementation status\nA local evidence-only definition exists. This is not a claim of live deployment or complete application parity.\n\n## Acceptance criteria\n- Serve CISOs, managers and engineers with both headline findings and drillable evidence.\n- Declare the metric definition, denominator, current/historical scope, snapshot watermark and list caps.\n- Keep selected client, device group, time range and relevant filters across dashboard links; validate count/detail reconciliation for every tenant.\n- Refresh analysis with the underlying evidence, not static generated claims.\n- Present missing, stale, failed and unknown data explicitly; do not replace them with safe-looking zeros.\n- Verify application-specific KPI parity and live Grafana rendering before closing.\n- Measure every query against the two-second budget, including selected drill states.\n- Export approved evidence/narrative outputs with provenance where supported.\n\n## Dependencies\nApplication parity certification and drill contracts are required. Workshop tools require approved deck generation and authorized write workflows. Specialized models and missing feeds must stay visibly unavailable until their dependencies are met.\n\nNo customer data is included in this request.",
+    "url": "https://github.com/Quisitive/SpyglassCoachDashboard/issues/109",
+    "number": 109,
+    "status": "existing"
+  },
+  {
+    "uid": "sg-reports-secure-score-roadmap",
+    "type": "feature",
+    "title": "Feature request: Grafana dashboard - Secure Score Roadmap (/reports/secure-score-roadmap)",
+    "body": "## Dashboard\nSecure Score Roadmap\nApplication/planned route: /reports/secure-score-roadmap\n\n## Implementation status\nA local evidence-only definition exists. This is not a claim of live deployment or complete application parity.\n\n## Acceptance criteria\n- Serve CISOs, managers and engineers with both headline findings and drillable evidence.\n- Declare the metric definition, denominator, current/historical scope, snapshot watermark and list caps.\n- Keep selected client, device group, time range and relevant filters across dashboard links; validate count/detail reconciliation for every tenant.\n- Refresh analysis with the underlying evidence, not static generated claims.\n- Present missing, stale, failed and unknown data explicitly; do not replace them with safe-looking zeros.\n- Verify application-specific KPI parity and live Grafana rendering before closing.\n- Measure every query against the two-second budget, including selected drill states.\n- Export approved evidence/narrative outputs with provenance where supported.\n\n## Dependencies\nApplication parity certification and drill contracts are required. Workshop tools require approved deck generation and authorized write workflows. Specialized models and missing feeds must stay visibly unavailable until their dependencies are met.\n\nNo customer data is included in this request.",
+    "url": "https://github.com/Quisitive/SpyglassCoachDashboard/issues/110",
+    "number": 110,
+    "status": "existing"
+  },
+  {
+    "uid": "sg-reports-pim-governance",
+    "type": "feature",
+    "title": "Feature request: Grafana dashboard - Pim Governance (/reports/pim-governance)",
+    "body": "## Dashboard\nPim Governance\nApplication/planned route: /reports/pim-governance\n\n## Implementation status\nA local evidence-only definition exists. This is not a claim of live deployment or complete application parity.\n\n## Acceptance criteria\n- Serve CISOs, managers and engineers with both headline findings and drillable evidence.\n- Declare the metric definition, denominator, current/historical scope, snapshot watermark and list caps.\n- Keep selected client, device group, time range and relevant filters across dashboard links; validate count/detail reconciliation for every tenant.\n- Refresh analysis with the underlying evidence, not static generated claims.\n- Present missing, stale, failed and unknown data explicitly; do not replace them with safe-looking zeros.\n- Verify application-specific KPI parity and live Grafana rendering before closing.\n- Measure every query against the two-second budget, including selected drill states.\n- Export approved evidence/narrative outputs with provenance where supported.\n\n## Dependencies\nApplication parity certification and drill contracts are required. Workshop tools require approved deck generation and authorized write workflows. Specialized models and missing feeds must stay visibly unavailable until their dependencies are met.\n\nNo customer data is included in this request.",
+    "url": "https://github.com/Quisitive/SpyglassCoachDashboard/issues/111",
+    "number": 111,
+    "status": "existing"
+  },
+  {
+    "uid": "sg-reports-conditional-access-coverage",
+    "type": "feature",
+    "title": "Feature request: Grafana dashboard - Conditional Access Coverage (/reports/conditional-access-coverage)",
+    "body": "## Dashboard\nConditional Access Coverage\nApplication/planned route: /reports/conditional-access-coverage\n\n## Implementation status\nA local evidence-only definition exists. This is not a claim of live deployment or complete application parity.\n\n## Acceptance criteria\n- Serve CISOs, managers and engineers with both headline findings and drillable evidence.\n- Declare the metric definition, denominator, current/historical scope, snapshot watermark and list caps.\n- Keep selected client, device group, time range and relevant filters across dashboard links; validate count/detail reconciliation for every tenant.\n- Refresh analysis with the underlying evidence, not static generated claims.\n- Present missing, stale, failed and unknown data explicitly; do not replace them with safe-looking zeros.\n- Verify application-specific KPI parity and live Grafana rendering before closing.\n- Measure every query against the two-second budget, including selected drill states.\n- Export approved evidence/narrative outputs with provenance where supported.\n\n## Dependencies\nApplication parity certification and drill contracts are required. Workshop tools require approved deck generation and authorized write workflows. Specialized models and missing feeds must stay visibly unavailable until their dependencies are met.\n\nNo customer data is included in this request.",
+    "url": "https://github.com/Quisitive/SpyglassCoachDashboard/issues/112",
+    "number": 112,
+    "status": "existing"
+  },
+  {
+    "uid": "sg-reports-license-utilization",
+    "type": "feature",
+    "title": "Feature request: Grafana dashboard - License Utilization (/reports/license-utilization)",
+    "body": "## Dashboard\nLicense Utilization\nApplication/planned route: /reports/license-utilization\n\n## Implementation status\nA local evidence-only definition exists. This is not a claim of live deployment or complete application parity.\n\n## Acceptance criteria\n- Serve CISOs, managers and engineers with both headline findings and drillable evidence.\n- Declare the metric definition, denominator, current/historical scope, snapshot watermark and list caps.\n- Keep selected client, device group, time range and relevant filters across dashboard links; validate count/detail reconciliation for every tenant.\n- Refresh analysis with the underlying evidence, not static generated claims.\n- Present missing, stale, failed and unknown data explicitly; do not replace them with safe-looking zeros.\n- Verify application-specific KPI parity and live Grafana rendering before closing.\n- Measure every query against the two-second budget, including selected drill states.\n- Export approved evidence/narrative outputs with provenance where supported.\n\n## Dependencies\nApplication parity certification and drill contracts are required. Workshop tools require approved deck generation and authorized write workflows. Specialized models and missing feeds must stay visibly unavailable until their dependencies are met.\n\nNo customer data is included in this request.",
+    "url": "https://github.com/Quisitive/SpyglassCoachDashboard/issues/113",
+    "number": 113,
+    "status": "existing"
+  },
+  {
+    "uid": "sg-reports-mfa-scorecard",
+    "type": "feature",
+    "title": "Feature request: Grafana dashboard - Mfa Scorecard (/reports/mfa-scorecard)",
+    "body": "## Dashboard\nMfa Scorecard\nApplication/planned route: /reports/mfa-scorecard\n\n## Implementation status\nA local evidence-only definition exists. This is not a claim of live deployment or complete application parity.\n\n## Acceptance criteria\n- Serve CISOs, managers and engineers with both headline findings and drillable evidence.\n- Declare the metric definition, denominator, current/historical scope, snapshot watermark and list caps.\n- Keep selected client, device group, time range and relevant filters across dashboard links; validate count/detail reconciliation for every tenant.\n- Refresh analysis with the underlying evidence, not static generated claims.\n- Present missing, stale, failed and unknown data explicitly; do not replace them with safe-looking zeros.\n- Verify application-specific KPI parity and live Grafana rendering before closing.\n- Measure every query against the two-second budget, including selected drill states.\n- Export approved evidence/narrative outputs with provenance where supported.\n\n## Dependencies\nApplication parity certification and drill contracts are required. Workshop tools require approved deck generation and authorized write workflows. Specialized models and missing feeds must stay visibly unavailable until their dependencies are met.\n\nNo customer data is included in this request.",
+    "url": "https://github.com/Quisitive/SpyglassCoachDashboard/issues/114",
+    "number": 114,
+    "status": "existing"
+  },
+  {
+    "uid": "sg-reports-compliance-coverage",
+    "type": "feature",
+    "title": "Feature request: Grafana dashboard - Compliance Coverage (/reports/compliance-coverage)",
+    "body": "## Dashboard\nCompliance Coverage\nApplication/planned route: /reports/compliance-coverage\n\n## Implementation status\nA local evidence-only definition exists. This is not a claim of live deployment or complete application parity.\n\n## Acceptance criteria\n- Serve CISOs, managers and engineers with both headline findings and drillable evidence.\n- Declare the metric definition, denominator, current/historical scope, snapshot watermark and list caps.\n- Keep selected client, device group, time range and relevant filters across dashboard links; validate count/detail reconciliation for every tenant.\n- Refresh analysis with the underlying evidence, not static generated claims.\n- Present missing, stale, failed and unknown data explicitly; do not replace them with safe-looking zeros.\n- Verify application-specific KPI parity and live Grafana rendering before closing.\n- Measure every query against the two-second budget, including selected drill states.\n- Export approved evidence/narrative outputs with provenance where supported.\n\n## Dependencies\nApplication parity certification and drill contracts are required. Workshop tools require approved deck generation and authorized write workflows. Specialized models and missing feeds must stay visibly unavailable until their dependencies are met.\n\nNo customer data is included in this request.",
+    "url": "https://github.com/Quisitive/SpyglassCoachDashboard/issues/115",
+    "number": 115,
+    "status": "existing"
+  },
+  {
+    "uid": "sg-reports-incident-response",
+    "type": "feature",
+    "title": "Feature request: Grafana dashboard - Incident Response (/reports/incident-response)",
+    "body": "## Dashboard\nIncident Response\nApplication/planned route: /reports/incident-response\n\n## Implementation status\nA local evidence-only definition exists. This is not a claim of live deployment or complete application parity.\n\n## Acceptance criteria\n- Serve CISOs, managers and engineers with both headline findings and drillable evidence.\n- Declare the metric definition, denominator, current/historical scope, snapshot watermark and list caps.\n- Keep selected client, device group, time range and relevant filters across dashboard links; validate count/detail reconciliation for every tenant.\n- Refresh analysis with the underlying evidence, not static generated claims.\n- Present missing, stale, failed and unknown data explicitly; do not replace them with safe-looking zeros.\n- Verify application-specific KPI parity and live Grafana rendering before closing.\n- Measure every query against the two-second budget, including selected drill states.\n- Export approved evidence/narrative outputs with provenance where supported.\n\n## Dependencies\nApplication parity certification and drill contracts are required. Workshop tools require approved deck generation and authorized write workflows. Specialized models and missing feeds must stay visibly unavailable until their dependencies are met.\n\nNo customer data is included in this request.",
+    "url": "https://github.com/Quisitive/SpyglassCoachDashboard/issues/116",
+    "number": 116,
+    "status": "existing"
+  },
+  {
+    "uid": "sg-reports-human-risk",
+    "type": "feature",
+    "title": "Feature request: Grafana dashboard - Human Risk (/reports/human-risk)",
+    "body": "## Dashboard\nHuman Risk\nApplication/planned route: /reports/human-risk\n\n## Implementation status\nA local evidence-only definition exists. This is not a claim of live deployment or complete application parity.\n\n## Acceptance criteria\n- Serve CISOs, managers and engineers with both headline findings and drillable evidence.\n- Declare the metric definition, denominator, current/historical scope, snapshot watermark and list caps.\n- Keep selected client, device group, time range and relevant filters across dashboard links; validate count/detail reconciliation for every tenant.\n- Refresh analysis with the underlying evidence, not static generated claims.\n- Present missing, stale, failed and unknown data explicitly; do not replace them with safe-looking zeros.\n- Verify application-specific KPI parity and live Grafana rendering before closing.\n- Measure every query against the two-second budget, including selected drill states.\n- Export approved evidence/narrative outputs with provenance where supported.\n\n## Dependencies\nApplication parity certification and drill contracts are required. Workshop tools require approved deck generation and authorized write workflows. Specialized models and missing feeds must stay visibly unavailable until their dependencies are met.\n\nNo customer data is included in this request.",
+    "url": "https://github.com/Quisitive/SpyglassCoachDashboard/issues/117",
+    "number": 117,
+    "status": "existing"
+  },
+  {
+    "uid": "sg-reports-change-drift",
+    "type": "feature",
+    "title": "Feature request: Grafana dashboard - Change Drift (/reports/change-drift)",
+    "body": "## Dashboard\nChange Drift\nApplication/planned route: /reports/change-drift\n\n## Implementation status\nA local evidence-only definition exists. This is not a claim of live deployment or complete application parity.\n\n## Acceptance criteria\n- Serve CISOs, managers and engineers with both headline findings and drillable evidence.\n- Declare the metric definition, denominator, current/historical scope, snapshot watermark and list caps.\n- Keep selected client, device group, time range and relevant filters across dashboard links; validate count/detail reconciliation for every tenant.\n- Refresh analysis with the underlying evidence, not static generated claims.\n- Present missing, stale, failed and unknown data explicitly; do not replace them with safe-looking zeros.\n- Verify application-specific KPI parity and live Grafana rendering before closing.\n- Measure every query against the two-second budget, including selected drill states.\n- Export approved evidence/narrative outputs with provenance where supported.\n\n## Dependencies\nApplication parity certification and drill contracts are required. Workshop tools require approved deck generation and authorized write workflows. Specialized models and missing feeds must stay visibly unavailable until their dependencies are met.\n\nNo customer data is included in this request.",
+    "url": "https://github.com/Quisitive/SpyglassCoachDashboard/issues/118",
+    "number": 118,
+    "status": "existing"
+  },
+  {
+    "uid": "sg-reports-incident-watchlist",
+    "type": "feature",
+    "title": "Feature request: Grafana dashboard - Incident Watchlist (/reports/incident-watchlist)",
+    "body": "## Dashboard\nIncident Watchlist\nApplication/planned route: /reports/incident-watchlist\n\n## Implementation status\nA local evidence-only definition exists. This is not a claim of live deployment or complete application parity.\n\n## Acceptance criteria\n- Serve CISOs, managers and engineers with both headline findings and drillable evidence.\n- Declare the metric definition, denominator, current/historical scope, snapshot watermark and list caps.\n- Keep selected client, device group, time range and relevant filters across dashboard links; validate count/detail reconciliation for every tenant.\n- Refresh analysis with the underlying evidence, not static generated claims.\n- Present missing, stale, failed and unknown data explicitly; do not replace them with safe-looking zeros.\n- Verify application-specific KPI parity and live Grafana rendering before closing.\n- Measure every query against the two-second budget, including selected drill states.\n- Export approved evidence/narrative outputs with provenance where supported.\n\n## Dependencies\nApplication parity certification and drill contracts are required. Workshop tools require approved deck generation and authorized write workflows. Specialized models and missing feeds must stay visibly unavailable until their dependencies are met.\n\nNo customer data is included in this request.",
+    "url": "https://github.com/Quisitive/SpyglassCoachDashboard/issues/119",
+    "number": 119,
+    "status": "existing"
+  },
+  {
+    "uid": "sg-reports-incident-mttr",
+    "type": "feature",
+    "title": "Feature request: Grafana dashboard - Incident Mttr (/reports/incident-mttr)",
+    "body": "## Dashboard\nIncident Mttr\nApplication/planned route: /reports/incident-mttr\n\n## Implementation status\nA local evidence-only definition exists. This is not a claim of live deployment or complete application parity.\n\n## Acceptance criteria\n- Serve CISOs, managers and engineers with both headline findings and drillable evidence.\n- Declare the metric definition, denominator, current/historical scope, snapshot watermark and list caps.\n- Keep selected client, device group, time range and relevant filters across dashboard links; validate count/detail reconciliation for every tenant.\n- Refresh analysis with the underlying evidence, not static generated claims.\n- Present missing, stale, failed and unknown data explicitly; do not replace them with safe-looking zeros.\n- Verify application-specific KPI parity and live Grafana rendering before closing.\n- Measure every query against the two-second budget, including selected drill states.\n- Export approved evidence/narrative outputs with provenance where supported.\n\n## Dependencies\nApplication parity certification and drill contracts are required. Workshop tools require approved deck generation and authorized write workflows. Specialized models and missing feeds must stay visibly unavailable until their dependencies are met.\n\nNo customer data is included in this request.",
+    "url": "https://github.com/Quisitive/SpyglassCoachDashboard/issues/120",
+    "number": 120,
+    "status": "existing"
+  },
+  {
+    "uid": "sg-reports-os-remediation",
+    "type": "feature",
+    "title": "Feature request: Grafana dashboard - Os Remediation (/reports/os-remediation)",
+    "body": "## Dashboard\nOs Remediation\nApplication/planned route: /reports/os-remediation\n\n## Implementation status\nA local evidence-only definition exists. This is not a claim of live deployment or complete application parity.\n\n## Acceptance criteria\n- Serve CISOs, managers and engineers with both headline findings and drillable evidence.\n- Declare the metric definition, denominator, current/historical scope, snapshot watermark and list caps.\n- Keep selected client, device group, time range and relevant filters across dashboard links; validate count/detail reconciliation for every tenant.\n- Refresh analysis with the underlying evidence, not static generated claims.\n- Present missing, stale, failed and unknown data explicitly; do not replace them with safe-looking zeros.\n- Verify application-specific KPI parity and live Grafana rendering before closing.\n- Measure every query against the two-second budget, including selected drill states.\n- Export approved evidence/narrative outputs with provenance where supported.\n\n## Dependencies\nApplication parity certification and drill contracts are required. Workshop tools require approved deck generation and authorized write workflows. Specialized models and missing feeds must stay visibly unavailable until their dependencies are met.\n\nNo customer data is included in this request.",
+    "url": "https://github.com/Quisitive/SpyglassCoachDashboard/issues/121",
+    "number": 121,
+    "status": "existing"
+  },
+  {
+    "uid": "sg-reports-incident-device-correlation",
+    "type": "feature",
+    "title": "Feature request: Grafana dashboard - Incident Device Correlation (/reports/incident-device-correlation)",
+    "body": "## Dashboard\nIncident Device Correlation\nApplication/planned route: /reports/incident-device-correlation\n\n## Implementation status\nA local evidence-only definition exists. This is not a claim of live deployment or complete application parity.\n\n## Acceptance criteria\n- Serve CISOs, managers and engineers with both headline findings and drillable evidence.\n- Declare the metric definition, denominator, current/historical scope, snapshot watermark and list caps.\n- Keep selected client, device group, time range and relevant filters across dashboard links; validate count/detail reconciliation for every tenant.\n- Refresh analysis with the underlying evidence, not static generated claims.\n- Present missing, stale, failed and unknown data explicitly; do not replace them with safe-looking zeros.\n- Verify application-specific KPI parity and live Grafana rendering before closing.\n- Measure every query against the two-second budget, including selected drill states.\n- Export approved evidence/narrative outputs with provenance where supported.\n\n## Dependencies\nApplication parity certification and drill contracts are required. Workshop tools require approved deck generation and authorized write workflows. Specialized models and missing feeds must stay visibly unavailable until their dependencies are met.\n\nNo customer data is included in this request.",
+    "url": "https://github.com/Quisitive/SpyglassCoachDashboard/issues/122",
+    "number": 122,
+    "status": "existing"
+  },
+  {
+    "uid": "sg-reports-linked-risk",
+    "type": "feature",
+    "title": "Feature request: Grafana dashboard - Linked Risk (/reports/linked-risk)",
+    "body": "## Dashboard\nLinked Risk\nApplication/planned route: /reports/linked-risk\n\n## Implementation status\nA local evidence-only definition exists. This is not a claim of live deployment or complete application parity.\n\n## Acceptance criteria\n- Serve CISOs, managers and engineers with both headline findings and drillable evidence.\n- Declare the metric definition, denominator, current/historical scope, snapshot watermark and list caps.\n- Keep selected client, device group, time range and relevant filters across dashboard links; validate count/detail reconciliation for every tenant.\n- Refresh analysis with the underlying evidence, not static generated claims.\n- Present missing, stale, failed and unknown data explicitly; do not replace them with safe-looking zeros.\n- Verify application-specific KPI parity and live Grafana rendering before closing.\n- Measure every query against the two-second budget, including selected drill states.\n- Export approved evidence/narrative outputs with provenance where supported.\n\n## Dependencies\nApplication parity certification and drill contracts are required. Workshop tools require approved deck generation and authorized write workflows. Specialized models and missing feeds must stay visibly unavailable until their dependencies are met.\n\nNo customer data is included in this request.",
+    "url": "https://github.com/Quisitive/SpyglassCoachDashboard/issues/123",
+    "number": 123,
+    "status": "existing"
+  },
+  {
+    "uid": "sg-reports-benchmark",
+    "type": "feature",
+    "title": "Feature request: Grafana dashboard - Benchmark (/reports/benchmark)",
+    "body": "## Dashboard\nBenchmark\nApplication/planned route: /reports/benchmark\n\n## Implementation status\nA local evidence-only definition exists. This is not a claim of live deployment or complete application parity.\n\n## Acceptance criteria\n- Serve CISOs, managers and engineers with both headline findings and drillable evidence.\n- Declare the metric definition, denominator, current/historical scope, snapshot watermark and list caps.\n- Keep selected client, device group, time range and relevant filters across dashboard links; validate count/detail reconciliation for every tenant.\n- Refresh analysis with the underlying evidence, not static generated claims.\n- Present missing, stale, failed and unknown data explicitly; do not replace them with safe-looking zeros.\n- Verify application-specific KPI parity and live Grafana rendering before closing.\n- Measure every query against the two-second budget, including selected drill states.\n- Export approved evidence/narrative outputs with provenance where supported.\n\n## Dependencies\nApplication parity certification and drill contracts are required. Workshop tools require approved deck generation and authorized write workflows. Specialized models and missing feeds must stay visibly unavailable until their dependencies are met.\n\nNo customer data is included in this request.",
+    "url": "https://github.com/Quisitive/SpyglassCoachDashboard/issues/124",
+    "number": 124,
+    "status": "existing"
+  },
+  {
+    "uid": "sg-reports-posture-trend",
+    "type": "feature",
+    "title": "Feature request: Grafana dashboard - Posture Trend (/reports/posture-trend)",
+    "body": "## Dashboard\nPosture Trend\nApplication/planned route: /reports/posture-trend\n\n## Implementation status\nA local evidence-only definition exists. This is not a claim of live deployment or complete application parity.\n\n## Acceptance criteria\n- Serve CISOs, managers and engineers with both headline findings and drillable evidence.\n- Declare the metric definition, denominator, current/historical scope, snapshot watermark and list caps.\n- Keep selected client, device group, time range and relevant filters across dashboard links; validate count/detail reconciliation for every tenant.\n- Refresh analysis with the underlying evidence, not static generated claims.\n- Present missing, stale, failed and unknown data explicitly; do not replace them with safe-looking zeros.\n- Verify application-specific KPI parity and live Grafana rendering before closing.\n- Measure every query against the two-second budget, including selected drill states.\n- Export approved evidence/narrative outputs with provenance where supported.\n\n## Dependencies\nApplication parity certification and drill contracts are required. Workshop tools require approved deck generation and authorized write workflows. Specialized models and missing feeds must stay visibly unavailable until their dependencies are met.\n\nNo customer data is included in this request.",
+    "url": "https://github.com/Quisitive/SpyglassCoachDashboard/issues/125",
+    "number": 125,
+    "status": "existing"
+  },
+  {
+    "uid": "sg-tactical-identity-risk",
+    "type": "feature",
+    "title": "Feature request: Grafana dashboard - Identity Risk (/tactical/identity-risk)",
+    "body": "## Dashboard\nIdentity Risk\nApplication/planned route: /tactical/identity-risk\n\n## Implementation status\nA local evidence-only definition exists. This is not a claim of live deployment or complete application parity.\n\n## Acceptance criteria\n- Serve CISOs, managers and engineers with both headline findings and drillable evidence.\n- Declare the metric definition, denominator, current/historical scope, snapshot watermark and list caps.\n- Keep selected client, device group, time range and relevant filters across dashboard links; validate count/detail reconciliation for every tenant.\n- Refresh analysis with the underlying evidence, not static generated claims.\n- Present missing, stale, failed and unknown data explicitly; do not replace them with safe-looking zeros.\n- Verify application-specific KPI parity and live Grafana rendering before closing.\n- Measure every query against the two-second budget, including selected drill states.\n- Export approved evidence/narrative outputs with provenance where supported.\n\n## Dependencies\nApplication parity certification and drill contracts are required. Workshop tools require approved deck generation and authorized write workflows. Specialized models and missing feeds must stay visibly unavailable until their dependencies are met.\n\nNo customer data is included in this request.",
+    "url": "https://github.com/Quisitive/SpyglassCoachDashboard/issues/126",
+    "number": 126,
+    "status": "existing"
+  },
+  {
+    "uid": "sg-tactical-id-protection",
+    "type": "feature",
+    "title": "Feature request: Grafana dashboard - Id Protection (/tactical/id-protection)",
+    "body": "## Dashboard\nId Protection\nApplication/planned route: /tactical/id-protection\n\n## Implementation status\nA local evidence-only definition exists. This is not a claim of live deployment or complete application parity.\n\n## Acceptance criteria\n- Serve CISOs, managers and engineers with both headline findings and drillable evidence.\n- Declare the metric definition, denominator, current/historical scope, snapshot watermark and list caps.\n- Keep selected client, device group, time range and relevant filters across dashboard links; validate count/detail reconciliation for every tenant.\n- Refresh analysis with the underlying evidence, not static generated claims.\n- Present missing, stale, failed and unknown data explicitly; do not replace them with safe-looking zeros.\n- Verify application-specific KPI parity and live Grafana rendering before closing.\n- Measure every query against the two-second budget, including selected drill states.\n- Export approved evidence/narrative outputs with provenance where supported.\n\n## Dependencies\nApplication parity certification and drill contracts are required. Workshop tools require approved deck generation and authorized write workflows. Specialized models and missing feeds must stay visibly unavailable until their dependencies are met.\n\nNo customer data is included in this request.",
+    "url": "https://github.com/Quisitive/SpyglassCoachDashboard/issues/127",
+    "number": 127,
+    "status": "existing"
+  },
+  {
+    "uid": "sg-tactical-risky-signins",
+    "type": "feature",
+    "title": "Feature request: Grafana dashboard - Risky Signins (/tactical/risky-signins)",
+    "body": "## Dashboard\nRisky Signins\nApplication/planned route: /tactical/risky-signins\n\n## Implementation status\nA local evidence-only definition exists. This is not a claim of live deployment or complete application parity.\n\n## Acceptance criteria\n- Serve CISOs, managers and engineers with both headline findings and drillable evidence.\n- Declare the metric definition, denominator, current/historical scope, snapshot watermark and list caps.\n- Keep selected client, device group, time range and relevant filters across dashboard links; validate count/detail reconciliation for every tenant.\n- Refresh analysis with the underlying evidence, not static generated claims.\n- Present missing, stale, failed and unknown data explicitly; do not replace them with safe-looking zeros.\n- Verify application-specific KPI parity and live Grafana rendering before closing.\n- Measure every query against the two-second budget, including selected drill states.\n- Export approved evidence/narrative outputs with provenance where supported.\n\n## Dependencies\nApplication parity certification and drill contracts are required. Workshop tools require approved deck generation and authorized write workflows. Specialized models and missing feeds must stay visibly unavailable until their dependencies are met.\n\nNo customer data is included in this request.",
+    "url": "https://github.com/Quisitive/SpyglassCoachDashboard/issues/128",
+    "number": 128,
+    "status": "existing"
+  },
+  {
+    "uid": "sg-tactical-risk-policy-impact",
+    "type": "feature",
+    "title": "Feature request: Grafana dashboard - Risk Policy Impact (/tactical/risk-policy-impact)",
+    "body": "## Dashboard\nRisk Policy Impact\nApplication/planned route: /tactical/risk-policy-impact\n\n## Implementation status\nA local evidence-only definition exists. This is not a claim of live deployment or complete application parity.\n\n## Acceptance criteria\n- Serve CISOs, managers and engineers with both headline findings and drillable evidence.\n- Declare the metric definition, denominator, current/historical scope, snapshot watermark and list caps.\n- Keep selected client, device group, time range and relevant filters across dashboard links; validate count/detail reconciliation for every tenant.\n- Refresh analysis with the underlying evidence, not static generated claims.\n- Present missing, stale, failed and unknown data explicitly; do not replace them with safe-looking zeros.\n- Verify application-specific KPI parity and live Grafana rendering before closing.\n- Measure every query against the two-second budget, including selected drill states.\n- Export approved evidence/narrative outputs with provenance where supported.\n\n## Dependencies\nApplication parity certification and drill contracts are required. Workshop tools require approved deck generation and authorized write workflows. Specialized models and missing feeds must stay visibly unavailable until their dependencies are met.\n\nNo customer data is included in this request.",
+    "url": "https://github.com/Quisitive/SpyglassCoachDashboard/issues/129",
+    "number": 129,
+    "status": "existing"
+  },
+  {
+    "uid": "sg-tactical-mfa-coverage",
+    "type": "feature",
+    "title": "Feature request: Grafana dashboard - Mfa Coverage (/tactical/mfa-coverage)",
+    "body": "## Dashboard\nMfa Coverage\nApplication/planned route: /tactical/mfa-coverage\n\n## Implementation status\nA local evidence-only definition exists. This is not a claim of live deployment or complete application parity.\n\n## Acceptance criteria\n- Serve CISOs, managers and engineers with both headline findings and drillable evidence.\n- Declare the metric definition, denominator, current/historical scope, snapshot watermark and list caps.\n- Keep selected client, device group, time range and relevant filters across dashboard links; validate count/detail reconciliation for every tenant.\n- Refresh analysis with the underlying evidence, not static generated claims.\n- Present missing, stale, failed and unknown data explicitly; do not replace them with safe-looking zeros.\n- Verify application-specific KPI parity and live Grafana rendering before closing.\n- Measure every query against the two-second budget, including selected drill states.\n- Export approved evidence/narrative outputs with provenance where supported.\n\n## Dependencies\nApplication parity certification and drill contracts are required. Workshop tools require approved deck generation and authorized write workflows. Specialized models and missing feeds must stay visibly unavailable until their dependencies are met.\n\nNo customer data is included in this request.",
+    "url": "https://github.com/Quisitive/SpyglassCoachDashboard/issues/130",
+    "number": 130,
+    "status": "existing"
+  },
+  {
+    "uid": "sg-tactical-mfa-registration-summary",
+    "type": "feature",
+    "title": "Feature request: Grafana dashboard - Mfa Registration Summary (/tactical/mfa-registration-summary)",
+    "body": "## Dashboard\nMfa Registration Summary\nApplication/planned route: /tactical/mfa-registration-summary\n\n## Implementation status\nA local evidence-only definition exists. This is not a claim of live deployment or complete application parity.\n\n## Acceptance criteria\n- Serve CISOs, managers and engineers with both headline findings and drillable evidence.\n- Declare the metric definition, denominator, current/historical scope, snapshot watermark and list caps.\n- Keep selected client, device group, time range and relevant filters across dashboard links; validate count/detail reconciliation for every tenant.\n- Refresh analysis with the underlying evidence, not static generated claims.\n- Present missing, stale, failed and unknown data explicitly; do not replace them with safe-looking zeros.\n- Verify application-specific KPI parity and live Grafana rendering before closing.\n- Measure every query against the two-second budget, including selected drill states.\n- Export approved evidence/narrative outputs with provenance where supported.\n\n## Dependencies\nApplication parity certification and drill contracts are required. Workshop tools require approved deck generation and authorized write workflows. Specialized models and missing feeds must stay visibly unavailable until their dependencies are met.\n\nNo customer data is included in this request.",
+    "url": "https://github.com/Quisitive/SpyglassCoachDashboard/issues/131",
+    "number": 131,
+    "status": "existing"
+  },
+  {
+    "uid": "sg-tactical-guest-accounts",
+    "type": "feature",
+    "title": "Feature request: Grafana dashboard - Guest Accounts (/tactical/guest-accounts)",
+    "body": "## Dashboard\nGuest Accounts\nApplication/planned route: /tactical/guest-accounts\n\n## Implementation status\nA local evidence-only definition exists. This is not a claim of live deployment or complete application parity.\n\n## Acceptance criteria\n- Serve CISOs, managers and engineers with both headline findings and drillable evidence.\n- Declare the metric definition, denominator, current/historical scope, snapshot watermark and list caps.\n- Keep selected client, device group, time range and relevant filters across dashboard links; validate count/detail reconciliation for every tenant.\n- Refresh analysis with the underlying evidence, not static generated claims.\n- Present missing, stale, failed and unknown data explicitly; do not replace them with safe-looking zeros.\n- Verify application-specific KPI parity and live Grafana rendering before closing.\n- Measure every query against the two-second budget, including selected drill states.\n- Export approved evidence/narrative outputs with provenance where supported.\n\n## Dependencies\nApplication parity certification and drill contracts are required. Workshop tools require approved deck generation and authorized write workflows. Specialized models and missing feeds must stay visibly unavailable until their dependencies are met.\n\nNo customer data is included in this request.",
+    "url": "https://github.com/Quisitive/SpyglassCoachDashboard/issues/132",
+    "number": 132,
+    "status": "existing"
+  },
+  {
+    "uid": "sg-tactical-external-sharing",
+    "type": "feature",
+    "title": "Feature request: Grafana dashboard - External Sharing (/tactical/external-sharing)",
+    "body": "## Dashboard\nExternal Sharing\nApplication/planned route: /tactical/external-sharing\n\n## Implementation status\nA local evidence-only definition exists. This is not a claim of live deployment or complete application parity.\n\n## Acceptance criteria\n- Serve CISOs, managers and engineers with both headline findings and drillable evidence.\n- Declare the metric definition, denominator, current/historical scope, snapshot watermark and list caps.\n- Keep selected client, device group, time range and relevant filters across dashboard links; validate count/detail reconciliation for every tenant.\n- Refresh analysis with the underlying evidence, not static generated claims.\n- Present missing, stale, failed and unknown data explicitly; do not replace them with safe-looking zeros.\n- Verify application-specific KPI parity and live Grafana rendering before closing.\n- Measure every query against the two-second budget, including selected drill states.\n- Export approved evidence/narrative outputs with provenance where supported.\n\n## Dependencies\nApplication parity certification and drill contracts are required. Workshop tools require approved deck generation and authorized write workflows. Specialized models and missing feeds must stay visibly unavailable until their dependencies are met.\n\nNo customer data is included in this request.",
+    "url": "https://github.com/Quisitive/SpyglassCoachDashboard/issues/133",
+    "number": 133,
+    "status": "existing"
+  },
+  {
+    "uid": "sg-tactical-oauth-apps",
+    "type": "feature",
+    "title": "Feature request: Grafana dashboard - Oauth Apps (/tactical/oauth-apps)",
+    "body": "## Dashboard\nOauth Apps\nApplication/planned route: /tactical/oauth-apps\n\n## Implementation status\nA local evidence-only definition exists. This is not a claim of live deployment or complete application parity.\n\n## Acceptance criteria\n- Serve CISOs, managers and engineers with both headline findings and drillable evidence.\n- Declare the metric definition, denominator, current/historical scope, snapshot watermark and list caps.\n- Keep selected client, device group, time range and relevant filters across dashboard links; validate count/detail reconciliation for every tenant.\n- Refresh analysis with the underlying evidence, not static generated claims.\n- Present missing, stale, failed and unknown data explicitly; do not replace them with safe-looking zeros.\n- Verify application-specific KPI parity and live Grafana rendering before closing.\n- Measure every query against the two-second budget, including selected drill states.\n- Export approved evidence/narrative outputs with provenance where supported.\n\n## Dependencies\nApplication parity certification and drill contracts are required. Workshop tools require approved deck generation and authorized write workflows. Specialized models and missing feeds must stay visibly unavailable until their dependencies are met.\n\nNo customer data is included in this request.",
+    "url": "https://github.com/Quisitive/SpyglassCoachDashboard/issues/134",
+    "number": 134,
+    "status": "existing"
+  },
+  {
+    "uid": "sg-tactical-certificate-health",
+    "type": "feature",
+    "title": "Feature request: Grafana dashboard - Certificate Health (/tactical/certificate-health)",
+    "body": "## Dashboard\nCertificate Health\nApplication/planned route: /tactical/certificate-health\n\n## Implementation status\nA local evidence-only definition exists. This is not a claim of live deployment or complete application parity.\n\n## Acceptance criteria\n- Serve CISOs, managers and engineers with both headline findings and drillable evidence.\n- Declare the metric definition, denominator, current/historical scope, snapshot watermark and list caps.\n- Keep selected client, device group, time range and relevant filters across dashboard links; validate count/detail reconciliation for every tenant.\n- Refresh analysis with the underlying evidence, not static generated claims.\n- Present missing, stale, failed and unknown data explicitly; do not replace them with safe-looking zeros.\n- Verify application-specific KPI parity and live Grafana rendering before closing.\n- Measure every query against the two-second budget, including selected drill states.\n- Export approved evidence/narrative outputs with provenance where supported.\n\n## Dependencies\nApplication parity certification and drill contracts are required. Workshop tools require approved deck generation and authorized write workflows. Specialized models and missing feeds must stay visibly unavailable until their dependencies are met.\n\nNo customer data is included in this request.",
+    "url": "https://github.com/Quisitive/SpyglassCoachDashboard/issues/135",
+    "number": 135,
+    "status": "existing"
+  },
+  {
+    "uid": "sg-tactical-email-threats",
+    "type": "feature",
+    "title": "Feature request: Grafana dashboard - Email Threats (/tactical/email-threats)",
+    "body": "## Dashboard\nEmail Threats\nApplication/planned route: /tactical/email-threats\n\n## Implementation status\nA local evidence-only definition exists. This is not a claim of live deployment or complete application parity.\n\n## Acceptance criteria\n- Serve CISOs, managers and engineers with both headline findings and drillable evidence.\n- Declare the metric definition, denominator, current/historical scope, snapshot watermark and list caps.\n- Keep selected client, device group, time range and relevant filters across dashboard links; validate count/detail reconciliation for every tenant.\n- Refresh analysis with the underlying evidence, not static generated claims.\n- Present missing, stale, failed and unknown data explicitly; do not replace them with safe-looking zeros.\n- Verify application-specific KPI parity and live Grafana rendering before closing.\n- Measure every query against the two-second budget, including selected drill states.\n- Export approved evidence/narrative outputs with provenance where supported.\n\n## Dependencies\nApplication parity certification and drill contracts are required. Workshop tools require approved deck generation and authorized write workflows. Specialized models and missing feeds must stay visibly unavailable until their dependencies are met.\n\nNo customer data is included in this request.",
+    "url": "https://github.com/Quisitive/SpyglassCoachDashboard/issues/136",
+    "number": 136,
+    "status": "existing"
+  },
+  {
+    "uid": "sg-tactical-domain-health",
+    "type": "feature",
+    "title": "Feature request: Grafana dashboard - Domain Health (/tactical/domain-health)",
+    "body": "## Dashboard\nDomain Health\nApplication/planned route: /tactical/domain-health\n\n## Implementation status\nA local evidence-only definition exists. This is not a claim of live deployment or complete application parity.\n\n## Acceptance criteria\n- Serve CISOs, managers and engineers with both headline findings and drillable evidence.\n- Declare the metric definition, denominator, current/historical scope, snapshot watermark and list caps.\n- Keep selected client, device group, time range and relevant filters across dashboard links; validate count/detail reconciliation for every tenant.\n- Refresh analysis with the underlying evidence, not static generated claims.\n- Present missing, stale, failed and unknown data explicitly; do not replace them with safe-looking zeros.\n- Verify application-specific KPI parity and live Grafana rendering before closing.\n- Measure every query against the two-second budget, including selected drill states.\n- Export approved evidence/narrative outputs with provenance where supported.\n\n## Dependencies\nApplication parity certification and drill contracts are required. Workshop tools require approved deck generation and authorized write workflows. Specialized models and missing feeds must stay visibly unavailable until their dependencies are met.\n\nNo customer data is included in this request.",
+    "url": "https://github.com/Quisitive/SpyglassCoachDashboard/issues/137",
+    "number": 137,
+    "status": "existing"
+  },
+  {
+    "uid": "sg-tactical-sensitivity-labels",
+    "type": "feature",
+    "title": "Feature request: Grafana dashboard - Sensitivity Labels (/tactical/sensitivity-labels)",
+    "body": "## Dashboard\nSensitivity Labels\nApplication/planned route: /tactical/sensitivity-labels\n\n## Implementation status\nA local evidence-only definition exists. This is not a claim of live deployment or complete application parity.\n\n## Acceptance criteria\n- Serve CISOs, managers and engineers with both headline findings and drillable evidence.\n- Declare the metric definition, denominator, current/historical scope, snapshot watermark and list caps.\n- Keep selected client, device group, time range and relevant filters across dashboard links; validate count/detail reconciliation for every tenant.\n- Refresh analysis with the underlying evidence, not static generated claims.\n- Present missing, stale, failed and unknown data explicitly; do not replace them with safe-looking zeros.\n- Verify application-specific KPI parity and live Grafana rendering before closing.\n- Measure every query against the two-second budget, including selected drill states.\n- Export approved evidence/narrative outputs with provenance where supported.\n\n## Dependencies\nApplication parity certification and drill contracts are required. Workshop tools require approved deck generation and authorized write workflows. Specialized models and missing feeds must stay visibly unavailable until their dependencies are met.\n\nNo customer data is included in this request.",
+    "url": "https://github.com/Quisitive/SpyglassCoachDashboard/issues/138",
+    "number": 138,
+    "status": "existing"
+  },
+  {
+    "uid": "sg-tactical-compliance-alerts",
+    "type": "feature",
+    "title": "Feature request: Grafana dashboard - Compliance Alerts (/tactical/compliance-alerts)",
+    "body": "## Dashboard\nCompliance Alerts\nApplication/planned route: /tactical/compliance-alerts\n\n## Implementation status\nA local evidence-only definition exists. This is not a claim of live deployment or complete application parity.\n\n## Acceptance criteria\n- Serve CISOs, managers and engineers with both headline findings and drillable evidence.\n- Declare the metric definition, denominator, current/historical scope, snapshot watermark and list caps.\n- Keep selected client, device group, time range and relevant filters across dashboard links; validate count/detail reconciliation for every tenant.\n- Refresh analysis with the underlying evidence, not static generated claims.\n- Present missing, stale, failed and unknown data explicitly; do not replace them with safe-looking zeros.\n- Verify application-specific KPI parity and live Grafana rendering before closing.\n- Measure every query against the two-second budget, including selected drill states.\n- Export approved evidence/narrative outputs with provenance where supported.\n\n## Dependencies\nApplication parity certification and drill contracts are required. Workshop tools require approved deck generation and authorized write workflows. Specialized models and missing feeds must stay visibly unavailable until their dependencies are met.\n\nNo customer data is included in this request.",
+    "url": "https://github.com/Quisitive/SpyglassCoachDashboard/issues/139",
+    "number": 139,
+    "status": "existing"
+  },
+  {
+    "uid": "sg-tactical-cloud-discovery",
+    "type": "feature",
+    "title": "Feature request: Grafana dashboard - Cloud Discovery (/tactical/cloud-discovery)",
+    "body": "## Dashboard\nCloud Discovery\nApplication/planned route: /tactical/cloud-discovery\n\n## Implementation status\nA local evidence-only definition exists. This is not a claim of live deployment or complete application parity.\n\n## Acceptance criteria\n- Serve CISOs, managers and engineers with both headline findings and drillable evidence.\n- Declare the metric definition, denominator, current/historical scope, snapshot watermark and list caps.\n- Keep selected client, device group, time range and relevant filters across dashboard links; validate count/detail reconciliation for every tenant.\n- Refresh analysis with the underlying evidence, not static generated claims.\n- Present missing, stale, failed and unknown data explicitly; do not replace them with safe-looking zeros.\n- Verify application-specific KPI parity and live Grafana rendering before closing.\n- Measure every query against the two-second budget, including selected drill states.\n- Export approved evidence/narrative outputs with provenance where supported.\n\n## Dependencies\nApplication parity certification and drill contracts are required. Workshop tools require approved deck generation and authorized write workflows. Specialized models and missing feeds must stay visibly unavailable until their dependencies are met.\n\nNo customer data is included in this request.",
+    "url": "https://github.com/Quisitive/SpyglassCoachDashboard/issues/140",
+    "number": 140,
+    "status": "existing"
+  },
+  {
+    "uid": "sg-saw-overview",
+    "type": "feature",
+    "title": "Feature request: Grafana dashboard - Overview (/saw/overview)",
+    "body": "## Dashboard\nOverview\nApplication/planned route: /saw/overview\n\n## Implementation status\nA local evidence-only definition exists. This is not a claim of live deployment or complete application parity.\n\n## Acceptance criteria\n- Serve CISOs, managers and engineers with both headline findings and drillable evidence.\n- Declare the metric definition, denominator, current/historical scope, snapshot watermark and list caps.\n- Keep selected client, device group, time range and relevant filters across dashboard links; validate count/detail reconciliation for every tenant.\n- Refresh analysis with the underlying evidence, not static generated claims.\n- Present missing, stale, failed and unknown data explicitly; do not replace them with safe-looking zeros.\n- Verify application-specific KPI parity and live Grafana rendering before closing.\n- Measure every query against the two-second budget, including selected drill states.\n- Export approved evidence/narrative outputs with provenance where supported.\n\n## Dependencies\nApplication parity certification and drill contracts are required. Workshop tools require approved deck generation and authorized write workflows. Specialized models and missing feeds must stay visibly unavailable until their dependencies are met.\n\nNo customer data is included in this request.",
+    "url": "https://github.com/Quisitive/SpyglassCoachDashboard/issues/141",
+    "number": 141,
+    "status": "existing"
+  },
+  {
+    "uid": "sg-saw-identity-posture",
+    "type": "feature",
+    "title": "Feature request: Grafana dashboard - Identity Posture (/saw/identity-posture)",
+    "body": "## Dashboard\nIdentity Posture\nApplication/planned route: /saw/identity-posture\n\n## Implementation status\nA local evidence-only definition exists. This is not a claim of live deployment or complete application parity.\n\n## Acceptance criteria\n- Serve CISOs, managers and engineers with both headline findings and drillable evidence.\n- Declare the metric definition, denominator, current/historical scope, snapshot watermark and list caps.\n- Keep selected client, device group, time range and relevant filters across dashboard links; validate count/detail reconciliation for every tenant.\n- Refresh analysis with the underlying evidence, not static generated claims.\n- Present missing, stale, failed and unknown data explicitly; do not replace them with safe-looking zeros.\n- Verify application-specific KPI parity and live Grafana rendering before closing.\n- Measure every query against the two-second budget, including selected drill states.\n- Export approved evidence/narrative outputs with provenance where supported.\n\n## Dependencies\nApplication parity certification and drill contracts are required. Workshop tools require approved deck generation and authorized write workflows. Specialized models and missing feeds must stay visibly unavailable until their dependencies are met.\n\nNo customer data is included in this request.",
+    "url": "https://github.com/Quisitive/SpyglassCoachDashboard/issues/142",
+    "number": 142,
+    "status": "existing"
+  },
+  {
+    "uid": "sg-saw-maturity",
+    "type": "feature",
+    "title": "Feature request: Grafana dashboard - Maturity (/saw/maturity)",
+    "body": "## Dashboard\nMaturity\nApplication/planned route: /saw/maturity\n\n## Implementation status\nA local evidence-only definition exists. This is not a claim of live deployment or complete application parity.\n\n## Acceptance criteria\n- Serve CISOs, managers and engineers with both headline findings and drillable evidence.\n- Declare the metric definition, denominator, current/historical scope, snapshot watermark and list caps.\n- Keep selected client, device group, time range and relevant filters across dashboard links; validate count/detail reconciliation for every tenant.\n- Refresh analysis with the underlying evidence, not static generated claims.\n- Present missing, stale, failed and unknown data explicitly; do not replace them with safe-looking zeros.\n- Verify application-specific KPI parity and live Grafana rendering before closing.\n- Measure every query against the two-second budget, including selected drill states.\n- Export approved evidence/narrative outputs with provenance where supported.\n\n## Dependencies\nApplication parity certification and drill contracts are required. Workshop tools require approved deck generation and authorized write workflows. Specialized models and missing feeds must stay visibly unavailable until their dependencies are met.\n\nNo customer data is included in this request.",
+    "url": "https://github.com/Quisitive/SpyglassCoachDashboard/issues/143",
+    "number": 143,
+    "status": "existing"
+  },
+  {
+    "uid": "sg-saw-zero-trust-assessment",
+    "type": "feature",
+    "title": "Feature request: Grafana dashboard - Zero Trust Assessment (/saw/zero-trust-assessment)",
+    "body": "## Dashboard\nZero Trust Assessment\nApplication/planned route: /saw/zero-trust-assessment\n\n## Implementation status\nA local evidence-only definition exists. This is not a claim of live deployment or complete application parity.\n\n## Acceptance criteria\n- Serve CISOs, managers and engineers with both headline findings and drillable evidence.\n- Declare the metric definition, denominator, current/historical scope, snapshot watermark and list caps.\n- Keep selected client, device group, time range and relevant filters across dashboard links; validate count/detail reconciliation for every tenant.\n- Refresh analysis with the underlying evidence, not static generated claims.\n- Present missing, stale, failed and unknown data explicitly; do not replace them with safe-looking zeros.\n- Verify application-specific KPI parity and live Grafana rendering before closing.\n- Measure every query against the two-second budget, including selected drill states.\n- Export approved evidence/narrative outputs with provenance where supported.\n\n## Dependencies\nApplication parity certification and drill contracts are required. Workshop tools require approved deck generation and authorized write workflows. Specialized models and missing feeds must stay visibly unavailable until their dependencies are met.\n\nNo customer data is included in this request.",
+    "url": "https://github.com/Quisitive/SpyglassCoachDashboard/issues/144",
+    "number": 144,
+    "status": "existing"
+  },
+  {
+    "uid": "sg-saw-workshop",
+    "type": "feature",
+    "title": "Feature request: Grafana dashboard - Workshop (/saw/workshop)",
+    "body": "## Dashboard\nWorkshop\nApplication/planned route: /saw/workshop\n\n## Implementation status\nA local evidence-only definition exists. This is not a claim of live deployment or complete application parity.\n\n## Acceptance criteria\n- Serve CISOs, managers and engineers with both headline findings and drillable evidence.\n- Declare the metric definition, denominator, current/historical scope, snapshot watermark and list caps.\n- Keep selected client, device group, time range and relevant filters across dashboard links; validate count/detail reconciliation for every tenant.\n- Refresh analysis with the underlying evidence, not static generated claims.\n- Present missing, stale, failed and unknown data explicitly; do not replace them with safe-looking zeros.\n- Verify application-specific KPI parity and live Grafana rendering before closing.\n- Measure every query against the two-second budget, including selected drill states.\n- Export approved evidence/narrative outputs with provenance where supported.\n\n## Dependencies\nApplication parity certification and drill contracts are required. Workshop tools require approved deck generation and authorized write workflows. Specialized models and missing feeds must stay visibly unavailable until their dependencies are met.\n\nNo customer data is included in this request.",
+    "url": "https://github.com/Quisitive/SpyglassCoachDashboard/issues/145",
+    "number": 145,
+    "status": "existing"
+  },
+  {
+    "uid": "sg-saw-builder",
+    "type": "feature",
+    "title": "Feature request: Grafana dashboard - Builder (/saw/builder)",
+    "body": "## Dashboard\nBuilder\nApplication/planned route: /saw/builder\n\n## Implementation status\nA local evidence-only definition exists. This is not a claim of live deployment or complete application parity.\n\n## Acceptance criteria\n- Serve CISOs, managers and engineers with both headline findings and drillable evidence.\n- Declare the metric definition, denominator, current/historical scope, snapshot watermark and list caps.\n- Keep selected client, device group, time range and relevant filters across dashboard links; validate count/detail reconciliation for every tenant.\n- Refresh analysis with the underlying evidence, not static generated claims.\n- Present missing, stale, failed and unknown data explicitly; do not replace them with safe-looking zeros.\n- Verify application-specific KPI parity and live Grafana rendering before closing.\n- Measure every query against the two-second budget, including selected drill states.\n- Export approved evidence/narrative outputs with provenance where supported.\n\n## Dependencies\nApplication parity certification and drill contracts are required. Workshop tools require approved deck generation and authorized write workflows. Specialized models and missing feeds must stay visibly unavailable until their dependencies are met.\n\nNo customer data is included in this request.",
+    "url": "https://github.com/Quisitive/SpyglassCoachDashboard/issues/146",
+    "number": 146,
+    "status": "existing"
+  },
+  {
+    "uid": "sg-saw-business-value",
+    "type": "feature",
+    "title": "Feature request: Grafana dashboard - Business Value (/saw/business-value)",
+    "body": "## Dashboard\nBusiness Value\nApplication/planned route: /saw/business-value\n\n## Implementation status\nA local evidence-only definition exists. This is not a claim of live deployment or complete application parity.\n\n## Acceptance criteria\n- Serve CISOs, managers and engineers with both headline findings and drillable evidence.\n- Declare the metric definition, denominator, current/historical scope, snapshot watermark and list caps.\n- Keep selected client, device group, time range and relevant filters across dashboard links; validate count/detail reconciliation for every tenant.\n- Refresh analysis with the underlying evidence, not static generated claims.\n- Present missing, stale, failed and unknown data explicitly; do not replace them with safe-looking zeros.\n- Verify application-specific KPI parity and live Grafana rendering before closing.\n- Measure every query against the two-second budget, including selected drill states.\n- Export approved evidence/narrative outputs with provenance where supported.\n\n## Dependencies\nApplication parity certification and drill contracts are required. Workshop tools require approved deck generation and authorized write workflows. Specialized models and missing feeds must stay visibly unavailable until their dependencies are met.\n\nNo customer data is included in this request.",
+    "url": "https://github.com/Quisitive/SpyglassCoachDashboard/issues/147",
+    "number": 147,
+    "status": "existing"
+  },
+  {
+    "uid": "sg-saw-deck",
+    "type": "feature",
+    "title": "Feature request: Grafana dashboard - Deck (/saw/deck)",
+    "body": "## Dashboard\nDeck\nApplication/planned route: /saw/deck\n\n## Implementation status\nA local evidence-only definition exists. This is not a claim of live deployment or complete application parity.\n\n## Acceptance criteria\n- Serve CISOs, managers and engineers with both headline findings and drillable evidence.\n- Declare the metric definition, denominator, current/historical scope, snapshot watermark and list caps.\n- Keep selected client, device group, time range and relevant filters across dashboard links; validate count/detail reconciliation for every tenant.\n- Refresh analysis with the underlying evidence, not static generated claims.\n- Present missing, stale, failed and unknown data explicitly; do not replace them with safe-looking zeros.\n- Verify application-specific KPI parity and live Grafana rendering before closing.\n- Measure every query against the two-second budget, including selected drill states.\n- Export approved evidence/narrative outputs with provenance where supported.\n\n## Dependencies\nApplication parity certification and drill contracts are required. Workshop tools require approved deck generation and authorized write workflows. Specialized models and missing feeds must stay visibly unavailable until their dependencies are met.\n\nNo customer data is included in this request.",
+    "url": "https://github.com/Quisitive/SpyglassCoachDashboard/issues/148",
+    "number": 148,
+    "status": "existing"
+  },
+  {
+    "uid": "sg-saw-client-profile",
+    "type": "feature",
+    "title": "Feature request: Grafana dashboard - Client Profile (/saw/client-profile)",
+    "body": "## Dashboard\nClient Profile\nApplication/planned route: /saw/client-profile\n\n## Implementation status\nA local evidence-only definition exists. This is not a claim of live deployment or complete application parity.\n\n## Acceptance criteria\n- Serve CISOs, managers and engineers with both headline findings and drillable evidence.\n- Declare the metric definition, denominator, current/historical scope, snapshot watermark and list caps.\n- Keep selected client, device group, time range and relevant filters across dashboard links; validate count/detail reconciliation for every tenant.\n- Refresh analysis with the underlying evidence, not static generated claims.\n- Present missing, stale, failed and unknown data explicitly; do not replace them with safe-looking zeros.\n- Verify application-specific KPI parity and live Grafana rendering before closing.\n- Measure every query against the two-second budget, including selected drill states.\n- Export approved evidence/narrative outputs with provenance where supported.\n\n## Dependencies\nApplication parity certification and drill contracts are required. Workshop tools require approved deck generation and authorized write workflows. Specialized models and missing feeds must stay visibly unavailable until their dependencies are met.\n\nNo customer data is included in this request.",
+    "url": "https://github.com/Quisitive/SpyglassCoachDashboard/issues/149",
+    "number": 149,
+    "status": "existing"
+  },
+  {
+    "uid": "sg-saw-workspace",
+    "type": "feature",
+    "title": "Feature request: Grafana dashboard - Workspace (/saw/workspace)",
+    "body": "## Dashboard\nWorkspace\nApplication/planned route: /saw/workspace\n\n## Implementation status\nA local evidence-only definition exists. This is not a claim of live deployment or complete application parity.\n\n## Acceptance criteria\n- Serve CISOs, managers and engineers with both headline findings and drillable evidence.\n- Declare the metric definition, denominator, current/historical scope, snapshot watermark and list caps.\n- Keep selected client, device group, time range and relevant filters across dashboard links; validate count/detail reconciliation for every tenant.\n- Refresh analysis with the underlying evidence, not static generated claims.\n- Present missing, stale, failed and unknown data explicitly; do not replace them with safe-looking zeros.\n- Verify application-specific KPI parity and live Grafana rendering before closing.\n- Measure every query against the two-second budget, including selected drill states.\n- Export approved evidence/narrative outputs with provenance where supported.\n\n## Dependencies\nApplication parity certification and drill contracts are required. Workshop tools require approved deck generation and authorized write workflows. Specialized models and missing feeds must stay visibly unavailable until their dependencies are met.\n\nNo customer data is included in this request.",
+    "url": "https://github.com/Quisitive/SpyglassCoachDashboard/issues/150",
+    "number": 150,
+    "status": "existing"
+  },
+  {
+    "uid": "sg-saw-client-context",
+    "type": "feature",
+    "title": "Feature request: Grafana dashboard - Client Context (/saw/client-context)",
+    "body": "## Dashboard\nClient Context\nApplication/planned route: /saw/client-context\n\n## Implementation status\nA local evidence-only definition exists. This is not a claim of live deployment or complete application parity.\n\n## Acceptance criteria\n- Serve CISOs, managers and engineers with both headline findings and drillable evidence.\n- Declare the metric definition, denominator, current/historical scope, snapshot watermark and list caps.\n- Keep selected client, device group, time range and relevant filters across dashboard links; validate count/detail reconciliation for every tenant.\n- Refresh analysis with the underlying evidence, not static generated claims.\n- Present missing, stale, failed and unknown data explicitly; do not replace them with safe-looking zeros.\n- Verify application-specific KPI parity and live Grafana rendering before closing.\n- Measure every query against the two-second budget, including selected drill states.\n- Export approved evidence/narrative outputs with provenance where supported.\n\n## Dependencies\nApplication parity certification and drill contracts are required. Workshop tools require approved deck generation and authorized write workflows. Specialized models and missing feeds must stay visibly unavailable until their dependencies are met.\n\nNo customer data is included in this request.",
+    "url": "https://github.com/Quisitive/SpyglassCoachDashboard/issues/151",
+    "number": 151,
+    "status": "existing"
+  },
+  {
+    "uid": "sg-saw-identity-mfa",
+    "type": "feature",
+    "title": "Feature request: Grafana dashboard - Identity Mfa (/saw/identity-mfa)",
+    "body": "## Dashboard\nIdentity Mfa\nApplication/planned route: /saw/identity-mfa\n\n## Implementation status\nA local evidence-only definition exists. This is not a claim of live deployment or complete application parity.\n\n## Acceptance criteria\n- Serve CISOs, managers and engineers with both headline findings and drillable evidence.\n- Declare the metric definition, denominator, current/historical scope, snapshot watermark and list caps.\n- Keep selected client, device group, time range and relevant filters across dashboard links; validate count/detail reconciliation for every tenant.\n- Refresh analysis with the underlying evidence, not static generated claims.\n- Present missing, stale, failed and unknown data explicitly; do not replace them with safe-looking zeros.\n- Verify application-specific KPI parity and live Grafana rendering before closing.\n- Measure every query against the two-second budget, including selected drill states.\n- Export approved evidence/narrative outputs with provenance where supported.\n\n## Dependencies\nApplication parity certification and drill contracts are required. Workshop tools require approved deck generation and authorized write workflows. Specialized models and missing feeds must stay visibly unavailable until their dependencies are met.\n\nNo customer data is included in this request.",
+    "url": "https://github.com/Quisitive/SpyglassCoachDashboard/issues/152",
+    "number": 152,
+    "status": "existing"
+  },
+  {
+    "uid": "sg-saw-identity-priv-access",
+    "type": "feature",
+    "title": "Feature request: Grafana dashboard - Identity Priv Access (/saw/identity-priv-access)",
+    "body": "## Dashboard\nIdentity Priv Access\nApplication/planned route: /saw/identity-priv-access\n\n## Implementation status\nA local evidence-only definition exists. This is not a claim of live deployment or complete application parity.\n\n## Acceptance criteria\n- Serve CISOs, managers and engineers with both headline findings and drillable evidence.\n- Declare the metric definition, denominator, current/historical scope, snapshot watermark and list caps.\n- Keep selected client, device group, time range and relevant filters across dashboard links; validate count/detail reconciliation for every tenant.\n- Refresh analysis with the underlying evidence, not static generated claims.\n- Present missing, stale, failed and unknown data explicitly; do not replace them with safe-looking zeros.\n- Verify application-specific KPI parity and live Grafana rendering before closing.\n- Measure every query against the two-second budget, including selected drill states.\n- Export approved evidence/narrative outputs with provenance where supported.\n\n## Dependencies\nApplication parity certification and drill contracts are required. Workshop tools require approved deck generation and authorized write workflows. Specialized models and missing feeds must stay visibly unavailable until their dependencies are met.\n\nNo customer data is included in this request.",
+    "url": "https://github.com/Quisitive/SpyglassCoachDashboard/issues/153",
+    "number": 153,
+    "status": "existing"
+  },
+  {
+    "uid": "sg-saw-identity-entra-config",
+    "type": "feature",
+    "title": "Feature request: Grafana dashboard - Identity Entra Config (/saw/identity-entra-config)",
+    "body": "## Dashboard\nIdentity Entra Config\nApplication/planned route: /saw/identity-entra-config\n\n## Implementation status\nA local evidence-only definition exists. This is not a claim of live deployment or complete application parity.\n\n## Acceptance criteria\n- Serve CISOs, managers and engineers with both headline findings and drillable evidence.\n- Declare the metric definition, denominator, current/historical scope, snapshot watermark and list caps.\n- Keep selected client, device group, time range and relevant filters across dashboard links; validate count/detail reconciliation for every tenant.\n- Refresh analysis with the underlying evidence, not static generated claims.\n- Present missing, stale, failed and unknown data explicitly; do not replace them with safe-looking zeros.\n- Verify application-specific KPI parity and live Grafana rendering before closing.\n- Measure every query against the two-second budget, including selected drill states.\n- Export approved evidence/narrative outputs with provenance where supported.\n\n## Dependencies\nApplication parity certification and drill contracts are required. Workshop tools require approved deck generation and authorized write workflows. Specialized models and missing feeds must stay visibly unavailable until their dependencies are met.\n\nNo customer data is included in this request.",
+    "url": "https://github.com/Quisitive/SpyglassCoachDashboard/issues/154",
+    "number": 154,
+    "status": "existing"
+  },
+  {
+    "uid": "sg-saw-device-onboarding",
+    "type": "feature",
+    "title": "Feature request: Grafana dashboard - Device Onboarding (/saw/device-onboarding)",
+    "body": "## Dashboard\nDevice Onboarding\nApplication/planned route: /saw/device-onboarding\n\n## Implementation status\nA local evidence-only definition exists. This is not a claim of live deployment or complete application parity.\n\n## Acceptance criteria\n- Serve CISOs, managers and engineers with both headline findings and drillable evidence.\n- Declare the metric definition, denominator, current/historical scope, snapshot watermark and list caps.\n- Keep selected client, device group, time range and relevant filters across dashboard links; validate count/detail reconciliation for every tenant.\n- Refresh analysis with the underlying evidence, not static generated claims.\n- Present missing, stale, failed and unknown data explicitly; do not replace them with safe-looking zeros.\n- Verify application-specific KPI parity and live Grafana rendering before closing.\n- Measure every query against the two-second budget, including selected drill states.\n- Export approved evidence/narrative outputs with provenance where supported.\n\n## Dependencies\nApplication parity certification and drill contracts are required. Workshop tools require approved deck generation and authorized write workflows. Specialized models and missing feeds must stay visibly unavailable until their dependencies are met.\n\nNo customer data is included in this request.",
+    "url": "https://github.com/Quisitive/SpyglassCoachDashboard/issues/155",
+    "number": 155,
+    "status": "existing"
+  },
+  {
+    "uid": "sg-saw-device-vuln-posture",
+    "type": "feature",
+    "title": "Feature request: Grafana dashboard - Device Vuln Posture (/saw/device-vuln-posture)",
+    "body": "## Dashboard\nDevice Vuln Posture\nApplication/planned route: /saw/device-vuln-posture\n\n## Implementation status\nA local evidence-only definition exists. This is not a claim of live deployment or complete application parity.\n\n## Acceptance criteria\n- Serve CISOs, managers and engineers with both headline findings and drillable evidence.\n- Declare the metric definition, denominator, current/historical scope, snapshot watermark and list caps.\n- Keep selected client, device group, time range and relevant filters across dashboard links; validate count/detail reconciliation for every tenant.\n- Refresh analysis with the underlying evidence, not static generated claims.\n- Present missing, stale, failed and unknown data explicitly; do not replace them with safe-looking zeros.\n- Verify application-specific KPI parity and live Grafana rendering before closing.\n- Measure every query against the two-second budget, including selected drill states.\n- Export approved evidence/narrative outputs with provenance where supported.\n\n## Dependencies\nApplication parity certification and drill contracts are required. Workshop tools require approved deck generation and authorized write workflows. Specialized models and missing feeds must stay visibly unavailable until their dependencies are met.\n\nNo customer data is included in this request.",
+    "url": "https://github.com/Quisitive/SpyglassCoachDashboard/issues/156",
+    "number": 156,
+    "status": "existing"
+  },
+  {
+    "uid": "sg-saw-device-patch-state",
+    "type": "feature",
+    "title": "Feature request: Grafana dashboard - Device Patch State (/saw/device-patch-state)",
+    "body": "## Dashboard\nDevice Patch State\nApplication/planned route: /saw/device-patch-state\n\n## Implementation status\nA local evidence-only definition exists. This is not a claim of live deployment or complete application parity.\n\n## Acceptance criteria\n- Serve CISOs, managers and engineers with both headline findings and drillable evidence.\n- Declare the metric definition, denominator, current/historical scope, snapshot watermark and list caps.\n- Keep selected client, device group, time range and relevant filters across dashboard links; validate count/detail reconciliation for every tenant.\n- Refresh analysis with the underlying evidence, not static generated claims.\n- Present missing, stale, failed and unknown data explicitly; do not replace them with safe-looking zeros.\n- Verify application-specific KPI parity and live Grafana rendering before closing.\n- Measure every query against the two-second budget, including selected drill states.\n- Export approved evidence/narrative outputs with provenance where supported.\n\n## Dependencies\nApplication parity certification and drill contracts are required. Workshop tools require approved deck generation and authorized write workflows. Specialized models and missing feeds must stay visibly unavailable until their dependencies are met.\n\nNo customer data is included in this request.",
+    "url": "https://github.com/Quisitive/SpyglassCoachDashboard/issues/157",
+    "number": 157,
+    "status": "existing"
+  },
+  {
+    "uid": "sg-saw-apps-oauth-consent",
+    "type": "feature",
+    "title": "Feature request: Grafana dashboard - Apps Oauth Consent (/saw/apps-oauth-consent)",
+    "body": "## Dashboard\nApps Oauth Consent\nApplication/planned route: /saw/apps-oauth-consent\n\n## Implementation status\nA local evidence-only definition exists. This is not a claim of live deployment or complete application parity.\n\n## Acceptance criteria\n- Serve CISOs, managers and engineers with both headline findings and drillable evidence.\n- Declare the metric definition, denominator, current/historical scope, snapshot watermark and list caps.\n- Keep selected client, device group, time range and relevant filters across dashboard links; validate count/detail reconciliation for every tenant.\n- Refresh analysis with the underlying evidence, not static generated claims.\n- Present missing, stale, failed and unknown data explicitly; do not replace them with safe-looking zeros.\n- Verify application-specific KPI parity and live Grafana rendering before closing.\n- Measure every query against the two-second budget, including selected drill states.\n- Export approved evidence/narrative outputs with provenance where supported.\n\n## Dependencies\nApplication parity certification and drill contracts are required. Workshop tools require approved deck generation and authorized write workflows. Specialized models and missing feeds must stay visibly unavailable until their dependencies are met.\n\nNo customer data is included in this request.",
+    "url": "https://github.com/Quisitive/SpyglassCoachDashboard/issues/158",
+    "number": 158,
+    "status": "existing"
+  },
+  {
+    "uid": "sg-saw-apps-risky",
+    "type": "feature",
+    "title": "Feature request: Grafana dashboard - Apps Risky (/saw/apps-risky)",
+    "body": "## Dashboard\nApps Risky\nApplication/planned route: /saw/apps-risky\n\n## Implementation status\nA local evidence-only definition exists. This is not a claim of live deployment or complete application parity.\n\n## Acceptance criteria\n- Serve CISOs, managers and engineers with both headline findings and drillable evidence.\n- Declare the metric definition, denominator, current/historical scope, snapshot watermark and list caps.\n- Keep selected client, device group, time range and relevant filters across dashboard links; validate count/detail reconciliation for every tenant.\n- Refresh analysis with the underlying evidence, not static generated claims.\n- Present missing, stale, failed and unknown data explicitly; do not replace them with safe-looking zeros.\n- Verify application-specific KPI parity and live Grafana rendering before closing.\n- Measure every query against the two-second budget, including selected drill states.\n- Export approved evidence/narrative outputs with provenance where supported.\n\n## Dependencies\nApplication parity certification and drill contracts are required. Workshop tools require approved deck generation and authorized write workflows. Specialized models and missing feeds must stay visibly unavailable until their dependencies are met.\n\nNo customer data is included in this request.",
+    "url": "https://github.com/Quisitive/SpyglassCoachDashboard/issues/159",
+    "number": 159,
+    "status": "existing"
+  },
+  {
+    "uid": "sg-saw-network-attack-surface",
+    "type": "feature",
+    "title": "Feature request: Grafana dashboard - Network Attack Surface (/saw/network-attack-surface)",
+    "body": "## Dashboard\nNetwork Attack Surface\nApplication/planned route: /saw/network-attack-surface\n\n## Implementation status\nA local evidence-only definition exists. This is not a claim of live deployment or complete application parity.\n\n## Acceptance criteria\n- Serve CISOs, managers and engineers with both headline findings and drillable evidence.\n- Declare the metric definition, denominator, current/historical scope, snapshot watermark and list caps.\n- Keep selected client, device group, time range and relevant filters across dashboard links; validate count/detail reconciliation for every tenant.\n- Refresh analysis with the underlying evidence, not static generated claims.\n- Present missing, stale, failed and unknown data explicitly; do not replace them with safe-looking zeros.\n- Verify application-specific KPI parity and live Grafana rendering before closing.\n- Measure every query against the two-second budget, including selected drill states.\n- Export approved evidence/narrative outputs with provenance where supported.\n\n## Dependencies\nApplication parity certification and drill contracts are required. Workshop tools require approved deck generation and authorized write workflows. Specialized models and missing feeds must stay visibly unavailable until their dependencies are met.\n\nNo customer data is included in this request.",
+    "url": "https://github.com/Quisitive/SpyglassCoachDashboard/issues/160",
+    "number": 160,
+    "status": "existing"
+  },
+  {
+    "uid": "sg-presentations-builder",
+    "type": "feature",
+    "title": "Feature request: Grafana dashboard - Builder (/presentations/builder)",
+    "body": "## Dashboard\nBuilder\nApplication/planned route: /presentations/builder\n\n## Implementation status\nA local evidence-only definition exists. This is not a claim of live deployment or complete application parity.\n\n## Acceptance criteria\n- Serve CISOs, managers and engineers with both headline findings and drillable evidence.\n- Declare the metric definition, denominator, current/historical scope, snapshot watermark and list caps.\n- Keep selected client, device group, time range and relevant filters across dashboard links; validate count/detail reconciliation for every tenant.\n- Refresh analysis with the underlying evidence, not static generated claims.\n- Present missing, stale, failed and unknown data explicitly; do not replace them with safe-looking zeros.\n- Verify application-specific KPI parity and live Grafana rendering before closing.\n- Measure every query against the two-second budget, including selected drill states.\n- Export approved evidence/narrative outputs with provenance where supported.\n\n## Dependencies\nApplication parity certification and drill contracts are required. Workshop tools require approved deck generation and authorized write workflows. Specialized models and missing feeds must stay visibly unavailable until their dependencies are met.\n\nNo customer data is included in this request.",
+    "url": "https://github.com/Quisitive/SpyglassCoachDashboard/issues/161",
+    "number": 161,
+    "status": "existing"
+  },
+  {
+    "uid": "sg-presentations-vpw-update-compliance",
+    "type": "feature",
+    "title": "Feature request: Grafana dashboard - Vpw Update Compliance (/presentations/vpw-update-compliance)",
+    "body": "## Dashboard\nVpw Update Compliance\nApplication/planned route: /presentations/vpw-update-compliance\n\n## Implementation status\nA local evidence-only definition exists. This is not a claim of live deployment or complete application parity.\n\n## Acceptance criteria\n- Serve CISOs, managers and engineers with both headline findings and drillable evidence.\n- Declare the metric definition, denominator, current/historical scope, snapshot watermark and list caps.\n- Keep selected client, device group, time range and relevant filters across dashboard links; validate count/detail reconciliation for every tenant.\n- Refresh analysis with the underlying evidence, not static generated claims.\n- Present missing, stale, failed and unknown data explicitly; do not replace them with safe-looking zeros.\n- Verify application-specific KPI parity and live Grafana rendering before closing.\n- Measure every query against the two-second budget, including selected drill states.\n- Export approved evidence/narrative outputs with provenance where supported.\n\n## Dependencies\nApplication parity certification and drill contracts are required. Workshop tools require approved deck generation and authorized write workflows. Specialized models and missing feeds must stay visibly unavailable until their dependencies are met.\n\nNo customer data is included in this request.",
+    "url": "https://github.com/Quisitive/SpyglassCoachDashboard/issues/162",
+    "number": 162,
+    "status": "existing"
+  },
+  {
+    "uid": "sg-presentations-vpw-azure-updates",
+    "type": "feature",
+    "title": "Feature request: Grafana dashboard - Vpw Azure Updates (/presentations/vpw-azure-updates)",
+    "body": "## Dashboard\nVpw Azure Updates\nApplication/planned route: /presentations/vpw-azure-updates\n\n## Implementation status\nA local evidence-only definition exists. This is not a claim of live deployment or complete application parity.\n\n## Acceptance criteria\n- Serve CISOs, managers and engineers with both headline findings and drillable evidence.\n- Declare the metric definition, denominator, current/historical scope, snapshot watermark and list caps.\n- Keep selected client, device group, time range and relevant filters across dashboard links; validate count/detail reconciliation for every tenant.\n- Refresh analysis with the underlying evidence, not static generated claims.\n- Present missing, stale, failed and unknown data explicitly; do not replace them with safe-looking zeros.\n- Verify application-specific KPI parity and live Grafana rendering before closing.\n- Measure every query against the two-second budget, including selected drill states.\n- Export approved evidence/narrative outputs with provenance where supported.\n\n## Dependencies\nApplication parity certification and drill contracts are required. Workshop tools require approved deck generation and authorized write workflows. Specialized models and missing feeds must stay visibly unavailable until their dependencies are met.\n\nNo customer data is included in this request.",
+    "url": "https://github.com/Quisitive/SpyglassCoachDashboard/issues/163",
+    "number": 163,
+    "status": "existing"
+  },
+  {
+    "uid": "sg-presentations-vpw-patch-notes",
+    "type": "feature",
+    "title": "Feature request: Grafana dashboard - Vpw Patch Notes (/presentations/vpw-patch-notes)",
+    "body": "## Dashboard\nVpw Patch Notes\nApplication/planned route: /presentations/vpw-patch-notes\n\n## Implementation status\nA local blocked-no-feed definition exists. This is not a claim of live deployment or complete application parity.\n\n## Acceptance criteria\n- Serve CISOs, managers and engineers with both headline findings and drillable evidence.\n- Declare the metric definition, denominator, current/historical scope, snapshot watermark and list caps.\n- Keep selected client, device group, time range and relevant filters across dashboard links; validate count/detail reconciliation for every tenant.\n- Refresh analysis with the underlying evidence, not static generated claims.\n- Present missing, stale, failed and unknown data explicitly; do not replace them with safe-looking zeros.\n- Verify application-specific KPI parity and live Grafana rendering before closing.\n- Measure every query against the two-second budget, including selected drill states.\n- Export approved evidence/narrative outputs with provenance where supported.\n\n## Dependencies\nApplication parity certification and drill contracts are required. Workshop tools require approved deck generation and authorized write workflows. Specialized models and missing feeds must stay visibly unavailable until their dependencies are met.\n\nNo customer data is included in this request.",
+    "url": "https://github.com/Quisitive/SpyglassCoachDashboard/issues/164",
+    "number": 164,
+    "status": "existing"
+  },
+  {
+    "uid": "sg-sync-log",
+    "type": "feature",
+    "title": "Feature request: Grafana dashboard - Sync Log (/sync-log)",
+    "body": "## Dashboard\nSync Log\nApplication/planned route: /sync-log\n\n## Implementation status\nA local evidence-only definition exists. This is not a claim of live deployment or complete application parity.\n\n## Acceptance criteria\n- Serve CISOs, managers and engineers with both headline findings and drillable evidence.\n- Declare the metric definition, denominator, current/historical scope, snapshot watermark and list caps.\n- Keep selected client, device group, time range and relevant filters across dashboard links; validate count/detail reconciliation for every tenant.\n- Refresh analysis with the underlying evidence, not static generated claims.\n- Present missing, stale, failed and unknown data explicitly; do not replace them with safe-looking zeros.\n- Verify application-specific KPI parity and live Grafana rendering before closing.\n- Measure every query against the two-second budget, including selected drill states.\n- Export approved evidence/narrative outputs with provenance where supported.\n\n## Dependencies\nApplication parity certification and drill contracts are required. Workshop tools require approved deck generation and authorized write workflows. Specialized models and missing feeds must stay visibly unavailable until their dependencies are met.\n\nNo customer data is included in this request.",
+    "url": "https://github.com/Quisitive/SpyglassCoachDashboard/issues/165",
+    "number": 165,
+    "status": "existing"
+  },
+  {
+    "uid": "sg-settings",
+    "type": "feature",
+    "title": "Feature request: Grafana dashboard - Settings (/settings)",
+    "body": "## Dashboard\nSettings\nApplication/planned route: /settings\n\n## Implementation status\nA local evidence-only definition exists. This is not a claim of live deployment or complete application parity.\n\n## Acceptance criteria\n- Serve CISOs, managers and engineers with both headline findings and drillable evidence.\n- Declare the metric definition, denominator, current/historical scope, snapshot watermark and list caps.\n- Keep selected client, device group, time range and relevant filters across dashboard links; validate count/detail reconciliation for every tenant.\n- Refresh analysis with the underlying evidence, not static generated claims.\n- Present missing, stale, failed and unknown data explicitly; do not replace them with safe-looking zeros.\n- Verify application-specific KPI parity and live Grafana rendering before closing.\n- Measure every query against the two-second budget, including selected drill states.\n- Export approved evidence/narrative outputs with provenance where supported.\n\n## Dependencies\nApplication parity certification and drill contracts are required. Workshop tools require approved deck generation and authorized write workflows. Specialized models and missing feeds must stay visibly unavailable until their dependencies are met.\n\nNo customer data is included in this request.",
+    "url": "https://github.com/Quisitive/SpyglassCoachDashboard/issues/166",
+    "number": 166,
+    "status": "existing"
+  },
+  {
+    "uid": "sg-reports-risk-exposure",
+    "type": "feature",
+    "title": "Feature request: Grafana dashboard - Risk Exposure and Direct Blast Radius (/reports/risk-exposure)",
+    "body": "## Dashboard\nRisk Exposure and Direct Blast Radius\nApplication/planned route: /reports/risk-exposure\n\n## Implementation status\nA local analytical definition exists. This is not a claim of live deployment or complete application parity.\n\n## Acceptance criteria\n- Serve CISOs, managers and engineers with both headline findings and drillable evidence.\n- Declare the metric definition, denominator, current/historical scope, snapshot watermark and list caps.\n- Keep selected client, device group, time range and relevant filters across dashboard links; validate count/detail reconciliation for every tenant.\n- Refresh analysis with the underlying evidence, not static generated claims.\n- Present missing, stale, failed and unknown data explicitly; do not replace them with safe-looking zeros.\n- Verify application-specific KPI parity and live Grafana rendering before closing.\n- Measure every query against the two-second budget, including selected drill states.\n- Export approved evidence/narrative outputs with provenance where supported.\n\n## Dependencies\nApplication parity certification and drill contracts are required. Workshop tools require approved deck generation and authorized write workflows. Specialized models and missing feeds must stay visibly unavailable until their dependencies are met.\n\nNo customer data is included in this request.",
+    "url": "https://github.com/Quisitive/SpyglassCoachDashboard/issues/167",
+    "number": 167,
+    "status": "existing"
+  },
+  {
+    "uid": "sg-reports-what-if",
+    "type": "feature",
+    "title": "Feature request: Grafana dashboard - What If - Remove One CVE (/reports/what-if)",
+    "body": "## Dashboard\nWhat If - Remove One CVE\nApplication/planned route: /reports/what-if\n\n## Implementation status\nA local analytical definition exists. This is not a claim of live deployment or complete application parity.\n\n## Acceptance criteria\n- Serve CISOs, managers and engineers with both headline findings and drillable evidence.\n- Declare the metric definition, denominator, current/historical scope, snapshot watermark and list caps.\n- Keep selected client, device group, time range and relevant filters across dashboard links; validate count/detail reconciliation for every tenant.\n- Refresh analysis with the underlying evidence, not static generated claims.\n- Present missing, stale, failed and unknown data explicitly; do not replace them with safe-looking zeros.\n- Verify application-specific KPI parity and live Grafana rendering before closing.\n- Measure every query against the two-second budget, including selected drill states.\n- Export approved evidence/narrative outputs with provenance where supported.\n\n## Dependencies\nApplication parity certification and drill contracts are required. Workshop tools require approved deck generation and authorized write workflows. Specialized models and missing feeds must stay visibly unavailable until their dependencies are met.\n\nNo customer data is included in this request.",
+    "url": "https://github.com/Quisitive/SpyglassCoachDashboard/issues/168",
+    "number": 168,
+    "status": "existing"
+  },
+  {
+    "uid": "sg-system-data-quality",
+    "type": "feature",
+    "title": "Feature request: Grafana dashboard - Data Quality and Reconciliation (/system/data-quality)",
+    "body": "## Dashboard\nData Quality and Reconciliation\nApplication/planned route: /system/data-quality\n\n## Implementation status\nA local analytical definition exists. This is not a claim of live deployment or complete application parity.\n\n## Acceptance criteria\n- Serve CISOs, managers and engineers with both headline findings and drillable evidence.\n- Declare the metric definition, denominator, current/historical scope, snapshot watermark and list caps.\n- Keep selected client, device group, time range and relevant filters across dashboard links; validate count/detail reconciliation for every tenant.\n- Refresh analysis with the underlying evidence, not static generated claims.\n- Present missing, stale, failed and unknown data explicitly; do not replace them with safe-looking zeros.\n- Verify application-specific KPI parity and live Grafana rendering before closing.\n- Measure every query against the two-second budget, including selected drill states.\n- Export approved evidence/narrative outputs with provenance where supported.\n\n## Dependencies\nApplication parity certification and drill contracts are required. Workshop tools require approved deck generation and authorized write workflows. Specialized models and missing feeds must stay visibly unavailable until their dependencies are met.\n\nNo customer data is included in this request.",
+    "url": "https://github.com/Quisitive/SpyglassCoachDashboard/issues/169",
+    "number": 169,
+    "status": "existing"
+  },
+  {
+    "uid": "sg-saw-evidence-pack",
+    "type": "feature",
+    "title": "Feature request: Grafana dashboard - Solution Alignment Workshop Evidence (/saw/evidence-pack)",
+    "body": "## Dashboard\nSolution Alignment Workshop Evidence\nApplication/planned route: /saw/evidence-pack\n\n## Implementation status\nA local analytical definition exists. This is not a claim of live deployment or complete application parity.\n\n## Acceptance criteria\n- Serve CISOs, managers and engineers with both headline findings and drillable evidence.\n- Declare the metric definition, denominator, current/historical scope, snapshot watermark and list caps.\n- Keep selected client, device group, time range and relevant filters across dashboard links; validate count/detail reconciliation for every tenant.\n- Refresh analysis with the underlying evidence, not static generated claims.\n- Present missing, stale, failed and unknown data explicitly; do not replace them with safe-looking zeros.\n- Verify application-specific KPI parity and live Grafana rendering before closing.\n- Measure every query against the two-second budget, including selected drill states.\n- Export approved evidence/narrative outputs with provenance where supported.\n\n## Dependencies\nApplication parity certification and drill contracts are required. Workshop tools require approved deck generation and authorized write workflows. Specialized models and missing feeds must stay visibly unavailable until their dependencies are met.\n\nNo customer data is included in this request.",
+    "url": "https://github.com/Quisitive/SpyglassCoachDashboard/issues/170",
+    "number": 170,
+    "status": "existing"
+  },
+  {
+    "uid": "sg-presentations-vpw-evidence-pack",
+    "type": "feature",
+    "title": "Feature request: Grafana dashboard - Vulnerability Prioritization Workshop Evidence (/presentations/vpw-evidence-pack)",
+    "body": "## Dashboard\nVulnerability Prioritization Workshop Evidence\nApplication/planned route: /presentations/vpw-evidence-pack\n\n## Implementation status\nA local analytical definition exists. This is not a claim of live deployment or complete application parity.\n\n## Acceptance criteria\n- Serve CISOs, managers and engineers with both headline findings and drillable evidence.\n- Declare the metric definition, denominator, current/historical scope, snapshot watermark and list caps.\n- Keep selected client, device group, time range and relevant filters across dashboard links; validate count/detail reconciliation for every tenant.\n- Refresh analysis with the underlying evidence, not static generated claims.\n- Present missing, stale, failed and unknown data explicitly; do not replace them with safe-looking zeros.\n- Verify application-specific KPI parity and live Grafana rendering before closing.\n- Measure every query against the two-second budget, including selected drill states.\n- Export approved evidence/narrative outputs with provenance where supported.\n\n## Dependencies\nApplication parity certification and drill contracts are required. Workshop tools require approved deck generation and authorized write workflows. Specialized models and missing feeds must stay visibly unavailable until their dependencies are met.\n\nNo customer data is included in this request.",
+    "url": "https://github.com/Quisitive/SpyglassCoachDashboard/issues/171",
+    "number": 171,
+    "status": "existing"
+  },
+  {
+    "uid": "gap-parity",
+    "type": "gap",
+    "title": "Grafana gap: certify every dashboard against application semantics",
+    "body": "## Need\nCertify every inventoried current/future page against application logic, filters, thresholds, all-tenant output and live rendering. Evidence-only views are not parity. Verify same-snapshot count/detail reconciliation, URL filters, caps and missing-data semantics. Coordinate scope with #65 and score family with #66 and #70.\n\n## Validation\nCover successful, empty, missing, stale, failed and cross-tenant cases. Preserve current behavior unless an explicitly reviewed semantic change is intended. Update the dashboard inventory with implementation and validation state.\n\nNo customer records or source queries are needed in this issue.",
+    "url": "https://github.com/Quisitive/SpyglassCoachDashboard/issues/96",
+    "number": 96,
+    "status": "existing"
+  },
+  {
+    "uid": "gap-decks",
+    "type": "gap",
+    "title": "Grafana gap: render approved SAW and VPW decks from pinned evidence",
+    "body": "## Need\nConsume versioned evidence packs rather than manually recomputing workshop facts. Map facts and charts to an approved slide template, keep provenance and drill links, export PowerPoint/PDF, require coach approval, validate slide numbers against their source, and preserve prior approved versions. Do not fabricate business context or approvals. Coordinate #71, #51 and #55.\n\n## Validation\nCover successful, empty, missing, stale, failed and cross-tenant cases. Preserve current behavior unless an explicitly reviewed semantic change is intended. Update the dashboard inventory with implementation and validation state.\n\nNo customer records or source queries are needed in this issue.",
+    "url": "https://github.com/Quisitive/SpyglassCoachDashboard/issues/172",
+    "number": 172,
+    "status": "existing"
+  },
+  {
+    "uid": "gap-scheduled-evidence",
+    "type": "gap",
+    "title": "Grafana gap: schedule atomic workshop evidence refresh and delivery",
+    "body": "## Need\nAfter a successful upstream snapshot, automatically produce client-isolated SAW/VPW evidence and reviewed briefing drafts. Use atomic publication, immutable snapshot IDs, retries, explicit failures, retention and role-controlled delivery. Never partially replace a published pack. Export age and feed watermark status; mark old artifacts stale. Include encrypted artifact storage and no customer data in logs or issue bodies. Coordinate #85.\n\n## Validation\nCover successful, empty, missing, stale, failed and cross-tenant cases. Preserve current behavior unless an explicitly reviewed semantic change is intended. Update the dashboard inventory with implementation and validation state.\n\nNo customer records or source queries are needed in this issue.",
+    "url": "https://github.com/Quisitive/SpyglassCoachDashboard/issues/173",
+    "number": 173,
+    "status": "existing"
+  },
+  {
+    "uid": "gap-graph",
+    "type": "gap",
+    "title": "Grafana gap: collect full attack graph and business-asset relationships",
+    "body": "## Need\nRecorded choke-point counts are not a complete attack graph. Persist stable nodes/edges and relationship evidence with tenant and snapshot IDs. Resolve asset and identity identifiers without fuzzy-name joins; capture criticality, business service and dependency mappings. Validate graph reachability and deduplicate blast-radius assets. Display unresolved relationships and confidence instead of a fabricated impact count.\n\n## Validation\nCover successful, empty, missing, stale, failed and cross-tenant cases. Preserve current behavior unless an explicitly reviewed semantic change is intended. Update the dashboard inventory with implementation and validation state.\n\nNo customer records or source queries are needed in this issue.",
+    "url": "https://github.com/Quisitive/SpyglassCoachDashboard/issues/174",
+    "number": 174,
+    "status": "existing"
+  },
+  {
+    "uid": "gap-what-if",
+    "type": "gap",
+    "title": "Grafana gap: validate policy, financial-loss and transitive risk scenarios",
+    "body": "## Need\nA one-CVE set-removal counterfactual is not a probability, policy simulation or financial forecast. Collect policy evaluation inputs, business-impact assumptions, graph edges and historical outcomes; define versioned models with uncertainty, validation and approval. Label scenarios hypothetical, separate observations from predictions, and never apply remediation from a dashboard scenario.\n\n## Validation\nCover successful, empty, missing, stale, failed and cross-tenant cases. Preserve current behavior unless an explicitly reviewed semantic change is intended. Update the dashboard inventory with implementation and validation state.\n\nNo customer records or source queries are needed in this issue.",
+    "url": "https://github.com/Quisitive/SpyglassCoachDashboard/issues/175",
+    "number": 175,
+    "status": "existing"
+  },
+  {
+    "uid": "gap-history",
+    "type": "gap",
+    "title": "Grafana gap: version historical scopes and record empty evidence sets",
+    "body": "## Need\nHistorical CVE and posture aggregates may use a legacy group scope. Record per-snapshot manifests, group scope, time cutoff, collection status, schema version and empty sets. Support historical entity drill-through and baselines with no members. Do not label an item resolved merely because collection failed or scope changed. Start a new series when definitions change; do not invent backfilled all-group history.\n\n## Validation\nCover successful, empty, missing, stale, failed and cross-tenant cases. Preserve current behavior unless an explicitly reviewed semantic change is intended. Update the dashboard inventory with implementation and validation state.\n\nNo customer records or source queries are needed in this issue.",
+    "url": "https://github.com/Quisitive/SpyglassCoachDashboard/issues/176",
+    "number": 176,
+    "status": "existing"
+  },
+  {
+    "uid": "gap-feeds",
+    "type": "gap",
+    "title": "Grafana gap: complete missing security feeds without treating emptiness as safety",
+    "body": "## Need\nSurface per-domain collection status and implement missing domain, compliance, browser-extension and remediation evidence feeds. Distinguish no findings, not collected, forbidden, failed and stale. Keep permission diagnosis actionable and tenant isolated. Update dashboards automatically once valid data arrives. Coordinate #63, #73, #74 and #75; patch compliance requires the real Intune/Azure Update Manager feeds in #83 and #84.\n\n## Validation\nCover successful, empty, missing, stale, failed and cross-tenant cases. Preserve current behavior unless an explicitly reviewed semantic change is intended. Update the dashboard inventory with implementation and validation state.\n\nNo customer records or source queries are needed in this issue.",
+    "url": "https://github.com/Quisitive/SpyglassCoachDashboard/issues/177",
+    "number": 177,
+    "status": "existing"
+  },
+  {
+    "uid": "gap-incident-history",
+    "type": "gap",
+    "title": "Grafana gap: persist incident transitions and incident-asset relationships",
+    "body": "## Need\nTrue MTTR requires stable incident IDs, resolved timestamps and reopen/status transitions; LastUpdateDateTime must not be called resolution time. Persist complete incidents rather than a latest-item cap, plus provider incident-to-device/user relationships. Validate incident aging/MTTR units and links against the same evidence. Missing entity links must remain unknown, not fuzzy-matched.\n\n## Validation\nCover successful, empty, missing, stale, failed and cross-tenant cases. Preserve current behavior unless an explicitly reviewed semantic change is intended. Update the dashboard inventory with implementation and validation state.\n\nNo customer records or source queries are needed in this issue.",
+    "url": "https://github.com/Quisitive/SpyglassCoachDashboard/issues/178",
+    "number": 178,
+    "status": "existing"
+  },
+  {
+    "uid": "gap-benchmark",
+    "type": "gap",
+    "title": "Grafana gap: define consented peer cohorts and defensible comparisons",
+    "body": "## Need\nWithin-client posture history is not a peer benchmark. Define consented, anonymized cohorts with sector, size, region, minimum cohort size, freshness, denominator and schema-version rules. Show confidence and unavailable cohorts. Validate privacy and permissions before comparison; never expose another customer's records.\n\n## Validation\nCover successful, empty, missing, stale, failed and cross-tenant cases. Preserve current behavior unless an explicitly reviewed semantic change is intended. Update the dashboard inventory with implementation and validation state.\n\nNo customer records or source queries are needed in this issue.",
+    "url": "https://github.com/Quisitive/SpyglassCoachDashboard/issues/179",
+    "number": 179,
+    "status": "existing"
+  },
+  {
+    "uid": "gap-write-actions",
+    "type": "gap",
+    "title": "Grafana gap: keep workshop editing and approvals behind an authorized API",
+    "body": "## Need\nGrafana snapshots are read-only. Implement tenant-authorized application/API workflows for customer profile edits, context, maturity assessment, assignment, workshop content and approvals, with concurrency checks, audit trail and validation. Link from evidence dashboards to these workflows; do not write directly to snapshot SQLite or trust client-supplied tenant IDs.\n\n## Validation\nCover successful, empty, missing, stale, failed and cross-tenant cases. Preserve current behavior unless an explicitly reviewed semantic change is intended. Update the dashboard inventory with implementation and validation state.\n\nNo customer records or source queries are needed in this issue.",
+    "url": "https://github.com/Quisitive/SpyglassCoachDashboard/issues/180",
+    "number": 180,
+    "status": "existing"
+  },
+  {
+    "uid": "gap-collection-quality",
+    "type": "gap",
+    "title": "Grafana gap: publish endpoint watermarks and invalid score observations",
+    "body": "## Need\nExpose collection status, per-endpoint timestamps and completeness rather than a single successful client sync label. Reject failed zero/zero score observations, report stale carried-forward values, distinguish cloud and tenant score families, and retain invalid-attempt diagnostics. Current lists and historical aggregates must show their separate cutoffs. Coordinate #63, #66, #67 and #85.\n\n## Validation\nCover successful, empty, missing, stale, failed and cross-tenant cases. Preserve current behavior unless an explicitly reviewed semantic change is intended. Update the dashboard inventory with implementation and validation state.\n\nNo customer records or source queries are needed in this issue.",
+    "url": "https://github.com/Quisitive/SpyglassCoachDashboard/issues/181",
+    "number": 181,
+    "status": "existing"
+  },
+  {
+    "uid": "gap-drill-contracts",
+    "type": "gap",
+    "title": "Grafana gap: enforce every KPI and entity drill-through contract",
+    "body": "## Need\nTest dashboard targets, accepted URL variable names, URL encoding and equivalent selected-client, group, severity, status and entity filters. Verify exact source rows behind every KPI, not simply presence of a link. Complete legacy KPI/chart and entity-link coverage, and show unsupported drill parameters as failures. Maintain historical-detail links for historical aggregates rather than sending users to incomparable current lists.\n\n## Validation\nCover successful, empty, missing, stale, failed and cross-tenant cases. Preserve current behavior unless an explicitly reviewed semantic change is intended. Update the dashboard inventory with implementation and validation state.\n\nNo customer records or source queries are needed in this issue.",
+    "url": "https://github.com/Quisitive/SpyglassCoachDashboard/issues/182",
+    "number": 182,
+    "status": "existing"
+  },
+  {
+    "uid": "gap-performance-release",
+    "type": "gap",
+    "title": "Grafana gap: certify query latency and publish a fully validated build",
+    "body": "## Need\nRequire every all-tenant dashboard query to complete within two seconds on deployed snapshots, including cold-cache and filtered drill states. The saved offline fixture had five latency failures; targeted source-query fixes passed, but a final rebuild and live publication were permission-blocked. Rebuild only with approval, rerun the complete query and link suites, verify live rendering, and publish a release manifest tying dashboard query versions to the snapshot. Never mark an old generated artifact validated by a later source-only test.\n\n## Validation\nCover successful, empty, missing, stale, failed and cross-tenant cases. Preserve current behavior unless an explicitly reviewed semantic change is intended. Update the dashboard inventory with implementation and validation state.\n\nNo customer records or source queries are needed in this issue.",
+    "url": "https://github.com/Quisitive/SpyglassCoachDashboard/issues/183",
+    "number": 183,
+    "status": "created"
+  }
+]

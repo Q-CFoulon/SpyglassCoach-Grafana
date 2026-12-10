@@ -1,0 +1,19 @@
+# Snapshots and build output contain client security data. Never commit or share.
+data/
+out/
+out-*/
+briefings/
+*.clixml
+tools/validation-results.json
+tools/*.log
+tools/*.err
+tools/batches.txt
+tools/routes.txt
+# Local authoring scratch is not part of a progress release.
+_scratch_reports/
+_vuln_scratch/
+scratch-saw/
+scratch-tactical-a/
+specs/coach/_q.py
+__pycache__/
+*.py[cod]
